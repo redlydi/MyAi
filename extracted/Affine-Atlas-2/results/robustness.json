@@ -1,0 +1,52 @@
+{
+  "consensus": {
+    "ce": 2.2566430602087024,
+    "ppl": 9.550973249177392,
+    "positions": 1970,
+    "n": 19992
+  },
+  "atlas_edge": {
+    "ce": 2.2834596954473927,
+    "ppl": 9.810563324719311,
+    "positions": 1970,
+    "n": 19992
+  },
+  "atlas": {
+    "ce": 2.438284538897957,
+    "ppl": 11.453376059500497,
+    "positions": 1970,
+    "n": 19992
+  },
+  "transformer": {
+    "ce": 2.4674991971733764,
+    "ppl": 11.792918181222781,
+    "positions": 1970,
+    "n": 19992
+  },
+  "ssm": {
+    "ce": 2.256535019097971,
+    "ppl": 9.549941407160668,
+    "positions": 1970,
+    "n": 19992
+  },
+  "gru": {
+    "ce": 2.222244551965073,
+    "ppl": 9.228020409161674,
+    "positions": 1970,
+    "n": 19992
+  },
+  "samples": [
+    {
+      "prompt": "The function ",
+      "continuation": "object item to the func[T: executed.\n\ntuple is used as item a the same the key.\n\n   Since items the objects being integer\n\n   string the string Formatting objec"
+    },
+    {
+      "prompt": "If the value ",
+      "continuation": "passed and the string the code as an attribute is reference a recursive the types determination.\n\nexpression*, clear to a command.\n\n   Changes the nextate the s"
+    },
+    {
+      "prompt": "A class ",
+      "continuation": "or subpattern may [filename* or_attr\" to right failing is\n           method the string, which the expression*, clear different to \"method object, the same yield"
+    }
+  ]
+}

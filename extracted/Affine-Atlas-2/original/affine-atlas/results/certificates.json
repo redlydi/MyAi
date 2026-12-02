@@ -1,0 +1,574 @@
+[
+  {
+    "seed": 19,
+    "task": "add",
+    "boundary": false,
+    "ok": false,
+    "failure": "soundness",
+    "witness": [
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        1
+      ]
+    ]
+  },
+  {
+    "seed": 19,
+    "task": "add",
+    "boundary": true,
+    "ok": true,
+    "completeness": [
+      9,
+      36
+    ],
+    "soundness": [
+      9,
+      72
+    ]
+  },
+  {
+    "seed": 19,
+    "task": "compose",
+    "boundary": false,
+    "ok": true,
+    "completeness": [
+      17,
+      68
+    ],
+    "soundness": [
+      17,
+      272
+    ]
+  },
+  {
+    "seed": 19,
+    "task": "compose",
+    "boundary": true,
+    "ok": true,
+    "completeness": [
+      17,
+      68
+    ],
+    "soundness": [
+      17,
+      272
+    ]
+  },
+  {
+    "seed": 19,
+    "task": "logic",
+    "boundary": false,
+    "ok": true,
+    "completeness": [
+      5,
+      15
+    ],
+    "soundness": [
+      5,
+      30
+    ]
+  },
+  {
+    "seed": 19,
+    "task": "logic",
+    "boundary": true,
+    "ok": true,
+    "completeness": [
+      5,
+      15
+    ],
+    "soundness": [
+      5,
+      30
+    ]
+  },
+  {
+    "seed": 19,
+    "task": "parity",
+    "boundary": false,
+    "ok": true,
+    "completeness": [
+      5,
+      10
+    ],
+    "soundness": [
+      5,
+      20
+    ]
+  },
+  {
+    "seed": 19,
+    "task": "parity",
+    "boundary": true,
+    "ok": true,
+    "completeness": [
+      5,
+      10
+    ],
+    "soundness": [
+      5,
+      20
+    ]
+  },
+  {
+    "seed": 19,
+    "task": "suffix",
+    "boundary": false,
+    "ok": true,
+    "completeness": [
+      5,
+      10
+    ],
+    "soundness": [
+      5,
+      20
+    ]
+  },
+  {
+    "seed": 19,
+    "task": "suffix",
+    "boundary": true,
+    "ok": true,
+    "completeness": [
+      5,
+      10
+    ],
+    "soundness": [
+      5,
+      20
+    ]
+  },
+  {
+    "seed": 53,
+    "task": "add",
+    "boundary": false,
+    "ok": false,
+    "failure": "soundness",
+    "witness": [
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        1
+      ]
+    ]
+  },
+  {
+    "seed": 53,
+    "task": "add",
+    "boundary": true,
+    "ok": true,
+    "completeness": [
+      9,
+      36
+    ],
+    "soundness": [
+      9,
+      72
+    ]
+  },
+  {
+    "seed": 53,
+    "task": "compose",
+    "boundary": false,
+    "ok": true,
+    "completeness": [
+      17,
+      68
+    ],
+    "soundness": [
+      17,
+      272
+    ]
+  },
+  {
+    "seed": 53,
+    "task": "compose",
+    "boundary": true,
+    "ok": true,
+    "completeness": [
+      17,
+      68
+    ],
+    "soundness": [
+      17,
+      272
+    ]
+  },
+  {
+    "seed": 53,
+    "task": "logic",
+    "boundary": false,
+    "ok": true,
+    "completeness": [
+      5,
+      15
+    ],
+    "soundness": [
+      5,
+      30
+    ]
+  },
+  {
+    "seed": 53,
+    "task": "logic",
+    "boundary": true,
+    "ok": true,
+    "completeness": [
+      5,
+      15
+    ],
+    "soundness": [
+      5,
+      30
+    ]
+  },
+  {
+    "seed": 53,
+    "task": "parity",
+    "boundary": false,
+    "ok": true,
+    "completeness": [
+      5,
+      10
+    ],
+    "soundness": [
+      5,
+      20
+    ]
+  },
+  {
+    "seed": 53,
+    "task": "parity",
+    "boundary": true,
+    "ok": true,
+    "completeness": [
+      5,
+      10
+    ],
+    "soundness": [
+      5,
+      20
+    ]
+  },
+  {
+    "seed": 53,
+    "task": "suffix",
+    "boundary": false,
+    "ok": true,
+    "completeness": [
+      5,
+      10
+    ],
+    "soundness": [
+      5,
+      20
+    ]
+  },
+  {
+    "seed": 53,
+    "task": "suffix",
+    "boundary": true,
+    "ok": true,
+    "completeness": [
+      5,
+      10
+    ],
+    "soundness": [
+      5,
+      20
+    ]
+  },
+  {
+    "seed": 97,
+    "task": "add",
+    "boundary": false,
+    "ok": false,
+    "failure": "soundness",
+    "witness": [
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        1
+      ]
+    ]
+  },
+  {
+    "seed": 97,
+    "task": "add",
+    "boundary": true,
+    "ok": true,
+    "completeness": [
+      9,
+      36
+    ],
+    "soundness": [
+      9,
+      72
+    ]
+  },
+  {
+    "seed": 97,
+    "task": "compose",
+    "boundary": false,
+    "ok": true,
+    "completeness": [
+      17,
+      68
+    ],
+    "soundness": [
+      17,
+      272
+    ]
+  },
+  {
+    "seed": 97,
+    "task": "compose",
+    "boundary": true,
+    "ok": true,
+    "completeness": [
+      17,
+      68
+    ],
+    "soundness": [
+      17,
+      272
+    ]
+  },
+  {
+    "seed": 97,
+    "task": "logic",
+    "boundary": false,
+    "ok": true,
+    "completeness": [
+      5,
+      15
+    ],
+    "soundness": [
+      5,
+      30
+    ]
+  },
+  {
+    "seed": 97,
+    "task": "logic",
+    "boundary": true,
+    "ok": true,
+    "completeness": [
+      5,
+      15
+    ],
+    "soundness": [
+      5,
+      30
+    ]
+  },
+  {
+    "seed": 97,
+    "task": "parity",
+    "boundary": false,
+    "ok": true,
+    "completeness": [
+      5,
+      10
+    ],
+    "soundness": [
+      5,
+      20
+    ]
+  },
+  {
+    "seed": 97,
+    "task": "parity",
+    "boundary": true,
+    "ok": true,
+    "completeness": [
+      5,
+      10
+    ],
+    "soundness": [
+      5,
+      20
+    ]
+  },
+  {
+    "seed": 97,
+    "task": "suffix",
+    "boundary": false,
+    "ok": true,
+    "completeness": [
+      5,
+      10
+    ],
+    "soundness": [
+      5,
+      20
+    ]
+  },
+  {
+    "seed": 97,
+    "task": "suffix",
+    "boundary": true,
+    "ok": true,
+    "completeness": [
+      5,
+      10
+    ],
+    "soundness": [
+      5,
+      20
+    ]
+  },
+  {
+    "seed": 811,
+    "task": "add",
+    "boundary": false,
+    "ok": false,
+    "failure": "soundness",
+    "witness": [
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        1
+      ]
+    ]
+  },
+  {
+    "seed": 811,
+    "task": "add",
+    "boundary": true,
+    "ok": true,
+    "completeness": [
+      9,
+      36
+    ],
+    "soundness": [
+      9,
+      72
+    ]
+  },
+  {
+    "seed": 811,
+    "task": "compose",
+    "boundary": false,
+    "ok": true,
+    "completeness": [
+      17,
+      68
+    ],
+    "soundness": [
+      17,
+      272
+    ]
+  },
+  {
+    "seed": 811,
+    "task": "compose",
+    "boundary": true,
+    "ok": true,
+    "completeness": [
+      17,
+      68
+    ],
+    "soundness": [
+      17,
+      272
+    ]
+  },
+  {
+    "seed": 811,
+    "task": "logic",
+    "boundary": false,
+    "ok": true,
+    "completeness": [
+      5,
+      15
+    ],
+    "soundness": [
+      5,
+      30
+    ]
+  },
+  {
+    "seed": 811,
+    "task": "logic",
+    "boundary": true,
+    "ok": true,
+    "completeness": [
+      5,
+      15
+    ],
+    "soundness": [
+      5,
+      30
+    ]
+  },
+  {
+    "seed": 811,
+    "task": "parity",
+    "boundary": false,
+    "ok": true,
+    "completeness": [
+      5,
+      10
+    ],
+    "soundness": [
+      5,
+      20
+    ]
+  },
+  {
+    "seed": 811,
+    "task": "parity",
+    "boundary": true,
+    "ok": true,
+    "completeness": [
+      5,
+      10
+    ],
+    "soundness": [
+      5,
+      20
+    ]
+  },
+  {
+    "seed": 811,
+    "task": "suffix",
+    "boundary": false,
+    "ok": true,
+    "completeness": [
+      5,
+      10
+    ],
+    "soundness": [
+      5,
+      20
+    ]
+  },
+  {
+    "seed": 811,
+    "task": "suffix",
+    "boundary": true,
+    "ok": true,
+    "completeness": [
+      5,
+      10
+    ],
+    "soundness": [
+      5,
+      20
+    ]
+  }
+]

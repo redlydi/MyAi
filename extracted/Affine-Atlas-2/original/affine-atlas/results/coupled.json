@@ -1,0 +1,866 @@
+[
+  {
+    "model": "Atlas2",
+    "world": 1427,
+    "n": 8,
+    "exact": 0.0,
+    "bit": 0.00546875,
+    "local_cert": [
+      13,
+      24
+    ],
+    "fit_s": 0.00028550100000757084,
+    "qps": 2567.811487969864,
+    "rejected": 79,
+    "bytes": 1430,
+    "peak_rss_mib": 24.625,
+    "parameters": 0
+  },
+  {
+    "model": "Pair",
+    "world": 1427,
+    "n": 8,
+    "exact": 0.0,
+    "bit": 0.0,
+    "local_cert": [
+      2,
+      24
+    ],
+    "fit_s": 0.0001465809999672274,
+    "qps": 3302.9816841425177,
+    "rejected": 80,
+    "bytes": 996,
+    "peak_rss_mib": 24.625,
+    "parameters": 0
+  },
+  {
+    "model": "Right",
+    "world": 1427,
+    "n": 8,
+    "exact": 0.0,
+    "bit": 0.5162109375,
+    "local_cert": [
+      3,
+      24
+    ],
+    "fit_s": 0.00015984100002697232,
+    "qps": 8765.219433983539,
+    "rejected": 0,
+    "bytes": 611,
+    "peak_rss_mib": 24.625,
+    "parameters": 0
+  },
+  {
+    "model": "TableCSP",
+    "world": 1427,
+    "n": 8,
+    "exact": 0.0,
+    "bit": 0.0,
+    "local_cert": null,
+    "fit_s": 0.0002028959999051949,
+    "qps": 68205.96154485949,
+    "rejected": 80,
+    "bytes": 3035,
+    "peak_rss_mib": 24.625,
+    "parameters": 0
+  },
+  {
+    "model": "Atlas2",
+    "world": 1427,
+    "n": 16,
+    "exact": 0.1625,
+    "bit": 0.20885416666666667,
+    "local_cert": [
+      18,
+      24
+    ],
+    "fit_s": 0.0005698590000520198,
+    "qps": 3326.5774703131133,
+    "rejected": 59,
+    "bytes": 1540,
+    "peak_rss_mib": 24.625,
+    "parameters": 0
+  },
+  {
+    "model": "Pair",
+    "world": 1427,
+    "n": 16,
+    "exact": 0.0,
+    "bit": 0.0,
+    "local_cert": [
+      10,
+      24
+    ],
+    "fit_s": 0.0002473429999554355,
+    "qps": 3623.8719849086133,
+    "rejected": 80,
+    "bytes": 1397,
+    "peak_rss_mib": 24.625,
+    "parameters": 0
+  },
+  {
+    "model": "Right",
+    "world": 1427,
+    "n": 16,
+    "exact": 0.0,
+    "bit": 0.5215494791666667,
+    "local_cert": [
+      3,
+      24
+    ],
+    "fit_s": 0.00028079300000172225,
+    "qps": 8105.672846317977,
+    "rejected": 0,
+    "bytes": 660,
+    "peak_rss_mib": 24.625,
+    "parameters": 0
+  },
+  {
+    "model": "TableCSP",
+    "world": 1427,
+    "n": 16,
+    "exact": 0.0,
+    "bit": 0.0,
+    "local_cert": null,
+    "fit_s": 0.00024025200002597558,
+    "qps": 52354.855978711756,
+    "rejected": 80,
+    "bytes": 5496,
+    "peak_rss_mib": 24.75,
+    "parameters": 0
+  },
+  {
+    "model": "Atlas2",
+    "world": 1427,
+    "n": 32,
+    "exact": 0.675,
+    "bit": 0.675,
+    "local_cert": [
+      22,
+      24
+    ],
+    "fit_s": 0.001240950999999768,
+    "qps": 2891.350737509006,
+    "rejected": 26,
+    "bytes": 1617,
+    "peak_rss_mib": 24.625,
+    "parameters": 0
+  },
+  {
+    "model": "Pair",
+    "world": 1427,
+    "n": 32,
+    "exact": 0.675,
+    "bit": 0.675,
+    "local_cert": [
+      22,
+      24
+    ],
+    "fit_s": 0.0005631589999666176,
+    "qps": 4438.295432681309,
+    "rejected": 26,
+    "bytes": 1588,
+    "peak_rss_mib": 24.625,
+    "parameters": 0
+  },
+  {
+    "model": "Right",
+    "world": 1427,
+    "n": 32,
+    "exact": 0.0,
+    "bit": 0.5186197916666667,
+    "local_cert": [
+      3,
+      24
+    ],
+    "fit_s": 0.0005233289999750923,
+    "qps": 8309.213245205538,
+    "rejected": 0,
+    "bytes": 707,
+    "peak_rss_mib": 24.625,
+    "parameters": 0
+  },
+  {
+    "model": "TableCSP",
+    "world": 1427,
+    "n": 32,
+    "exact": 0.0,
+    "bit": 0.0,
+    "local_cert": null,
+    "fit_s": 0.0013839570000300228,
+    "qps": 29520.01198587069,
+    "rejected": 80,
+    "bytes": 9718,
+    "peak_rss_mib": 25.0,
+    "parameters": 0
+  },
+  {
+    "model": "Atlas2",
+    "world": 1427,
+    "n": 96,
+    "exact": 1.0,
+    "bit": 1.0,
+    "local_cert": [
+      24,
+      24
+    ],
+    "fit_s": 0.0038264500000195767,
+    "qps": 2793.3602664455607,
+    "rejected": 0,
+    "bytes": 1649,
+    "peak_rss_mib": 24.625,
+    "parameters": 0
+  },
+  {
+    "model": "Pair",
+    "world": 1427,
+    "n": 96,
+    "exact": 1.0,
+    "bit": 1.0,
+    "local_cert": [
+      24,
+      24
+    ],
+    "fit_s": 0.0014102060000595884,
+    "qps": 4149.577969779934,
+    "rejected": 0,
+    "bytes": 1620,
+    "peak_rss_mib": 24.625,
+    "parameters": 0
+  },
+  {
+    "model": "Right",
+    "world": 1427,
+    "n": 96,
+    "exact": 0.0,
+    "bit": 0.5188802083333334,
+    "local_cert": [
+      4,
+      24
+    ],
+    "fit_s": 0.0016496169999982158,
+    "qps": 7780.881052439695,
+    "rejected": 0,
+    "bytes": 714,
+    "peak_rss_mib": 24.625,
+    "parameters": 0
+  },
+  {
+    "model": "TableCSP",
+    "world": 1427,
+    "n": 96,
+    "exact": 0.0,
+    "bit": 0.0,
+    "local_cert": null,
+    "fit_s": 0.002356193000082385,
+    "qps": 9966.77078616385,
+    "rejected": 80,
+    "bytes": 24274,
+    "peak_rss_mib": 25.125,
+    "parameters": 0
+  },
+  {
+    "model": "BiGRU",
+    "world": 1427,
+    "n": 96,
+    "exact": 0.0,
+    "bit": 0.4986979166666667,
+    "local_cert": null,
+    "fit_s": 2.0275592610000785,
+    "qps": 938.7180012747979,
+    "rejected": 0,
+    "bytes": 15144,
+    "peak_rss_mib": 25.375,
+    "parameters": 3688
+  },
+  {
+    "model": "Transformer",
+    "world": 1427,
+    "n": 96,
+    "exact": 0.0,
+    "bit": 0.4927734375,
+    "local_cert": null,
+    "fit_s": 2.000231990999964,
+    "qps": 9279.332259163997,
+    "rejected": 0,
+    "bytes": 10792,
+    "peak_rss_mib": 25.375,
+    "parameters": 2552
+  },
+  {
+    "model": "Atlas2",
+    "world": 1663,
+    "n": 8,
+    "exact": 0.0,
+    "bit": 0.0,
+    "local_cert": [
+      9,
+      24
+    ],
+    "fit_s": 0.0003063419999307371,
+    "qps": 2343.7766650365465,
+    "rejected": 80,
+    "bytes": 1418,
+    "peak_rss_mib": 24.625,
+    "parameters": 0
+  },
+  {
+    "model": "Pair",
+    "world": 1663,
+    "n": 8,
+    "exact": 0.0,
+    "bit": 0.0,
+    "local_cert": [
+      0,
+      24
+    ],
+    "fit_s": 0.000160852000021805,
+    "qps": 3407.584746952202,
+    "rejected": 80,
+    "bytes": 1006,
+    "peak_rss_mib": 24.625,
+    "parameters": 0
+  },
+  {
+    "model": "Right",
+    "world": 1663,
+    "n": 8,
+    "exact": 0.0,
+    "bit": 0.4622395833333333,
+    "local_cert": [
+      3,
+      24
+    ],
+    "fit_s": 0.00015359099995748693,
+    "qps": 8603.807464524754,
+    "rejected": 12,
+    "bytes": 599,
+    "peak_rss_mib": 24.625,
+    "parameters": 0
+  },
+  {
+    "model": "TableCSP",
+    "world": 1663,
+    "n": 8,
+    "exact": 0.0,
+    "bit": 0.0,
+    "local_cert": null,
+    "fit_s": 9.481300003244542e-05,
+    "qps": 58084.405353856404,
+    "rejected": 80,
+    "bytes": 3086,
+    "peak_rss_mib": 24.625,
+    "parameters": 0
+  },
+  {
+    "model": "Atlas2",
+    "world": 1663,
+    "n": 16,
+    "exact": 0.1875,
+    "bit": 0.2263671875,
+    "local_cert": [
+      18,
+      24
+    ],
+    "fit_s": 0.0005574410000690477,
+    "qps": 3500.1333550788804,
+    "rejected": 59,
+    "bytes": 1533,
+    "peak_rss_mib": 24.625,
+    "parameters": 0
+  },
+  {
+    "model": "Pair",
+    "world": 1663,
+    "n": 16,
+    "exact": 0.0,
+    "bit": 0.0,
+    "local_cert": [
+      12,
+      24
+    ],
+    "fit_s": 0.0002644589999363234,
+    "qps": 4362.614163497721,
+    "rejected": 80,
+    "bytes": 1451,
+    "peak_rss_mib": 24.625,
+    "parameters": 0
+  },
+  {
+    "model": "Right",
+    "world": 1663,
+    "n": 16,
+    "exact": 0.0,
+    "bit": 0.5702473958333333,
+    "local_cert": [
+      3,
+      24
+    ],
+    "fit_s": 0.00037497499999972206,
+    "qps": 5971.008811649082,
+    "rejected": 0,
+    "bytes": 660,
+    "peak_rss_mib": 24.625,
+    "parameters": 0
+  },
+  {
+    "model": "TableCSP",
+    "world": 1663,
+    "n": 16,
+    "exact": 0.0,
+    "bit": 0.0,
+    "local_cert": null,
+    "fit_s": 0.00019470400002319366,
+    "qps": 51106.45474242648,
+    "rejected": 80,
+    "bytes": 5496,
+    "peak_rss_mib": 24.75,
+    "parameters": 0
+  },
+  {
+    "model": "Atlas2",
+    "world": 1663,
+    "n": 32,
+    "exact": 0.875,
+    "bit": 0.875,
+    "local_cert": [
+      23,
+      24
+    ],
+    "fit_s": 0.0011001089999354008,
+    "qps": 3171.2989830917354,
+    "rejected": 10,
+    "bytes": 1639,
+    "peak_rss_mib": 24.625,
+    "parameters": 0
+  },
+  {
+    "model": "Pair",
+    "world": 1663,
+    "n": 32,
+    "exact": 0.4375,
+    "bit": 0.4375,
+    "local_cert": [
+      22,
+      24
+    ],
+    "fit_s": 0.0005325829999947018,
+    "qps": 4521.232811327628,
+    "rejected": 45,
+    "bytes": 1603,
+    "peak_rss_mib": 24.625,
+    "parameters": 0
+  },
+  {
+    "model": "Right",
+    "world": 1663,
+    "n": 32,
+    "exact": 0.0,
+    "bit": 0.5633463541666667,
+    "local_cert": [
+      4,
+      24
+    ],
+    "fit_s": 0.0005324219999920388,
+    "qps": 8498.132482225601,
+    "rejected": 0,
+    "bytes": 714,
+    "peak_rss_mib": 24.625,
+    "parameters": 0
+  },
+  {
+    "model": "TableCSP",
+    "world": 1663,
+    "n": 32,
+    "exact": 0.0,
+    "bit": 0.0,
+    "local_cert": null,
+    "fit_s": 0.000858103999917148,
+    "qps": 26813.1648616444,
+    "rejected": 80,
+    "bytes": 10096,
+    "peak_rss_mib": 25.0,
+    "parameters": 0
+  },
+  {
+    "model": "Atlas2",
+    "world": 1663,
+    "n": 96,
+    "exact": 1.0,
+    "bit": 1.0,
+    "local_cert": [
+      24,
+      24
+    ],
+    "fit_s": 0.003223780999974224,
+    "qps": 3146.868152242342,
+    "rejected": 0,
+    "bytes": 1649,
+    "peak_rss_mib": 24.625,
+    "parameters": 0
+  },
+  {
+    "model": "Pair",
+    "world": 1663,
+    "n": 96,
+    "exact": 1.0,
+    "bit": 1.0,
+    "local_cert": [
+      24,
+      24
+    ],
+    "fit_s": 0.0015527809999866804,
+    "qps": 3673.4730612271737,
+    "rejected": 0,
+    "bytes": 1620,
+    "peak_rss_mib": 24.625,
+    "parameters": 0
+  },
+  {
+    "model": "Right",
+    "world": 1663,
+    "n": 96,
+    "exact": 0.0,
+    "bit": 0.5633463541666667,
+    "local_cert": [
+      4,
+      24
+    ],
+    "fit_s": 0.0014744829999244757,
+    "qps": 8338.40847087298,
+    "rejected": 0,
+    "bytes": 714,
+    "peak_rss_mib": 24.625,
+    "parameters": 0
+  },
+  {
+    "model": "TableCSP",
+    "world": 1663,
+    "n": 96,
+    "exact": 0.0,
+    "bit": 0.0,
+    "local_cert": null,
+    "fit_s": 0.001463627000021006,
+    "qps": 10542.584662197121,
+    "rejected": 80,
+    "bytes": 24022,
+    "peak_rss_mib": 25.125,
+    "parameters": 0
+  },
+  {
+    "model": "BiGRU",
+    "world": 1663,
+    "n": 96,
+    "exact": 0.0,
+    "bit": 0.4958984375,
+    "local_cert": null,
+    "fit_s": 2.00132346700002,
+    "qps": 1397.8427756418448,
+    "rejected": 0,
+    "bytes": 15144,
+    "peak_rss_mib": 25.375,
+    "parameters": 3688
+  },
+  {
+    "model": "Transformer",
+    "world": 1663,
+    "n": 96,
+    "exact": 0.0,
+    "bit": 0.49602864583333334,
+    "local_cert": null,
+    "fit_s": 2.0003568900000346,
+    "qps": 10522.739442643162,
+    "rejected": 0,
+    "bytes": 10792,
+    "peak_rss_mib": 25.375,
+    "parameters": 2552
+  },
+  {
+    "model": "Atlas2",
+    "world": 1877,
+    "n": 8,
+    "exact": 0.0125,
+    "bit": 0.0125,
+    "local_cert": [
+      12,
+      24
+    ],
+    "fit_s": 0.0003245990000095844,
+    "qps": 2216.380029168181,
+    "rejected": 79,
+    "bytes": 1458,
+    "peak_rss_mib": 24.625,
+    "parameters": 0
+  },
+  {
+    "model": "Pair",
+    "world": 1877,
+    "n": 8,
+    "exact": 0.0,
+    "bit": 0.0,
+    "local_cert": [
+      0,
+      24
+    ],
+    "fit_s": 0.00014192399999046756,
+    "qps": 3125.1775003195926,
+    "rejected": 80,
+    "bytes": 1055,
+    "peak_rss_mib": 24.625,
+    "parameters": 0
+  },
+  {
+    "model": "Right",
+    "world": 1877,
+    "n": 8,
+    "exact": 0.0,
+    "bit": 0.25638020833333336,
+    "local_cert": [
+      0,
+      24
+    ],
+    "fit_s": 0.0001587189999554539,
+    "qps": 8964.626033882727,
+    "rejected": 39,
+    "bytes": 617,
+    "peak_rss_mib": 24.625,
+    "parameters": 0
+  },
+  {
+    "model": "TableCSP",
+    "world": 1877,
+    "n": 8,
+    "exact": 0.0,
+    "bit": 0.0,
+    "local_cert": null,
+    "fit_s": 9.411200005615683e-05,
+    "qps": 78090.30167316944,
+    "rejected": 80,
+    "bytes": 3139,
+    "peak_rss_mib": 24.625,
+    "parameters": 0
+  },
+  {
+    "model": "Atlas2",
+    "world": 1877,
+    "n": 16,
+    "exact": 0.125,
+    "bit": 0.125,
+    "local_cert": [
+      17,
+      24
+    ],
+    "fit_s": 0.0005831089999901451,
+    "qps": 3233.558778397743,
+    "rejected": 70,
+    "bytes": 1546,
+    "peak_rss_mib": 24.625,
+    "parameters": 0
+  },
+  {
+    "model": "Pair",
+    "world": 1877,
+    "n": 16,
+    "exact": 0.0125,
+    "bit": 0.0125,
+    "local_cert": [
+      13,
+      24
+    ],
+    "fit_s": 0.0002714490000244041,
+    "qps": 4050.3334943438913,
+    "rejected": 79,
+    "bytes": 1458,
+    "peak_rss_mib": 24.625,
+    "parameters": 0
+  },
+  {
+    "model": "Right",
+    "world": 1877,
+    "n": 16,
+    "exact": 0.0,
+    "bit": 0.4977213541666667,
+    "local_cert": [
+      1,
+      24
+    ],
+    "fit_s": 0.00029321199997411895,
+    "qps": 8392.604353165749,
+    "rejected": 0,
+    "bytes": 658,
+    "peak_rss_mib": 24.625,
+    "parameters": 0
+  },
+  {
+    "model": "TableCSP",
+    "world": 1877,
+    "n": 16,
+    "exact": 0.0,
+    "bit": 0.0,
+    "local_cert": null,
+    "fit_s": 0.000217196999983571,
+    "qps": 47733.067141965555,
+    "rejected": 80,
+    "bytes": 5356,
+    "peak_rss_mib": 24.75,
+    "parameters": 0
+  },
+  {
+    "model": "Atlas2",
+    "world": 1877,
+    "n": 32,
+    "exact": 0.775,
+    "bit": 0.775,
+    "local_cert": [
+      22,
+      24
+    ],
+    "fit_s": 0.0011429529999986698,
+    "qps": 3337.6975119145213,
+    "rejected": 18,
+    "bytes": 1625,
+    "peak_rss_mib": 24.625,
+    "parameters": 0
+  },
+  {
+    "model": "Pair",
+    "world": 1877,
+    "n": 32,
+    "exact": 0.775,
+    "bit": 0.775,
+    "local_cert": [
+      22,
+      24
+    ],
+    "fit_s": 0.0004755769999746917,
+    "qps": 4572.526239038513,
+    "rejected": 18,
+    "bytes": 1600,
+    "peak_rss_mib": 24.625,
+    "parameters": 0
+  },
+  {
+    "model": "Right",
+    "world": 1877,
+    "n": 32,
+    "exact": 0.0,
+    "bit": 0.49713541666666666,
+    "local_cert": [
+      3,
+      24
+    ],
+    "fit_s": 0.0005402650000405629,
+    "qps": 7918.272343854818,
+    "rejected": 0,
+    "bytes": 707,
+    "peak_rss_mib": 24.625,
+    "parameters": 0
+  },
+  {
+    "model": "TableCSP",
+    "world": 1877,
+    "n": 32,
+    "exact": 0.0,
+    "bit": 0.0,
+    "local_cert": null,
+    "fit_s": 0.0008582140000044092,
+    "qps": 27204.092584287566,
+    "rejected": 80,
+    "bytes": 9760,
+    "peak_rss_mib": 25.0,
+    "parameters": 0
+  },
+  {
+    "model": "Atlas2",
+    "world": 1877,
+    "n": 96,
+    "exact": 1.0,
+    "bit": 1.0,
+    "local_cert": [
+      24,
+      24
+    ],
+    "fit_s": 0.003295999999977539,
+    "qps": 3032.1290841069076,
+    "rejected": 0,
+    "bytes": 1637,
+    "peak_rss_mib": 24.625,
+    "parameters": 0
+  },
+  {
+    "model": "Pair",
+    "world": 1877,
+    "n": 96,
+    "exact": 1.0,
+    "bit": 1.0,
+    "local_cert": [
+      24,
+      24
+    ],
+    "fit_s": 0.0013793300000770614,
+    "qps": 4218.710169452025,
+    "rejected": 0,
+    "bytes": 1612,
+    "peak_rss_mib": 24.625,
+    "parameters": 0
+  },
+  {
+    "model": "Right",
+    "world": 1877,
+    "n": 96,
+    "exact": 0.0,
+    "bit": 0.4966796875,
+    "local_cert": [
+      4,
+      24
+    ],
+    "fit_s": 0.0016569679999065556,
+    "qps": 7408.76568108928,
+    "rejected": 0,
+    "bytes": 714,
+    "peak_rss_mib": 24.625,
+    "parameters": 0
+  },
+  {
+    "model": "TableCSP",
+    "world": 1877,
+    "n": 96,
+    "exact": 0.0,
+    "bit": 0.0,
+    "local_cert": null,
+    "fit_s": 0.001496946999964166,
+    "qps": 9938.793184604965,
+    "rejected": 80,
+    "bytes": 24484,
+    "peak_rss_mib": 25.125,
+    "parameters": 0
+  },
+  {
+    "model": "BiGRU",
+    "world": 1877,
+    "n": 96,
+    "exact": 0.0,
+    "bit": 0.5032552083333334,
+    "local_cert": null,
+    "fit_s": 2.000171608999949,
+    "qps": 1457.660342180732,
+    "rejected": 0,
+    "bytes": 15144,
+    "peak_rss_mib": 25.375,
+    "parameters": 3688
+  },
+  {
+    "model": "Transformer",
+    "world": 1877,
+    "n": 96,
+    "exact": 0.0,
+    "bit": 0.5059895833333333,
+    "local_cert": null,
+    "fit_s": 2.000055102000033,
+    "qps": 10789.932291879764,
+    "rejected": 0,
+    "bytes": 10792,
+    "peak_rss_mib": 25.375,
+    "parameters": 2552
+  }
+]

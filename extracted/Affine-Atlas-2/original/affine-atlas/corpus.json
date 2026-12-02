@@ -1,0 +1,2566 @@
+[
+ [
+  [
+   "pathlib",
+   "components in th"
+  ],
+  [
+   "statistics",
+   " simple linear r"
+  ],
+  [
+   "inspect",
+   "as no annotation"
+  ],
+  [
+   "pydoc",
+   "obal replacement"
+  ],
+  [
+   "statistics",
+   "the harmonic mea"
+  ],
+  [
+   "difflib",
+   "to line lists wi"
+  ],
+  [
+   "inspect",
+   "traceback object"
+  ],
+  [
+   "statistics",
+   "or an empty list"
+  ],
+  [
+   "difflib",
+   "repeatedly for e"
+  ],
+  [
+   "pydoc",
+   "ick a random por"
+  ],
+  [
+   "statistics",
+   "together with th"
+  ],
+  [
+   "inspect",
+   "get the mapping "
+  ],
+  [
+   "shutil",
+   "corresponding to"
+  ],
+  [
+   "inspect",
+   "ts and local var"
+  ],
+  [
+   "argparse",
+   "should be associ"
+  ],
+  [
+   "difflib",
+   "generates html f"
+  ],
+  [
+   "shutil",
+   "n is on our curr"
+  ],
+  [
+   "argparse",
+   "add the default "
+  ],
+  [
+   "statistics",
+   "andard deviation"
+  ],
+  [
+   "pydoc",
+   "at the python in"
+  ],
+  [
+   "pydoc",
+   "d pydoc web serv"
+  ],
+  [
+   "inspect",
+   "return tuple of "
+  ],
+  [
+   "statistics",
+   "of consecutive, "
+  ],
+  [
+   "difflib",
+   " to do useful wo"
+  ],
+  [
+   "inspect",
+   "one of the other"
+  ],
+  [
+   "argparse",
+   "e used by an arg"
+  ],
+  [
+   "difflib",
+   "back to bytes on"
+  ],
+  [
+   "shutil",
+   "same file, a sam"
+  ],
+  [
+   "inspect",
+   "get current stat"
+  ],
+  [
+   "pydoc",
+   "t default value "
+  ],
+  [
+   "statistics",
+   "al distribution "
+  ],
+  [
+   "calendar",
+   " week as a table"
+  ],
+  [
+   "difflib",
+   "ars in the block"
+  ],
+  [
+   "inspect",
+   "mes that could n"
+  ],
+  [
+   "difflib",
+   "tuple preceding "
+  ],
+  [
+   "textwrap",
+   "each tab will be"
+  ],
+  [
+   "difflib",
+   "with another, se"
+  ],
+  [
+   "difflib",
+   "of the matching "
+  ],
+  [
+   "pydoc",
+   "ntation to a fil"
+  ],
+  [
+   "difflib",
+   "that, and the me"
+  ],
+  [
+   "argparse",
+   "ples of such cal"
+  ],
+  [
+   "dataclasses",
+   "method is added "
+  ],
+  [
+   "pathlib",
+   "new path represe"
+  ],
+  [
+   "textwrap",
+   "reformat the sin"
+  ],
+  [
+   "pathlib",
+   "like access to t"
+  ],
+  [
+   "difflib",
+   "s returned by ge"
+  ],
+  [
+   "pydoc",
+   "t names to ancho"
+  ],
+  [
+   "dataclasses",
+   "if compare is tr"
+  ],
+  [
+   "statistics",
+   "some sources of "
+  ],
+  [
+   "shutil",
+   "fine an owner an"
+  ],
+  [
+   "pathlib",
+   "subclasses may o"
+  ],
+  [
+   "dataclasses",
+   "er is defined, t"
+  ],
+  [
+   "difflib",
+   "on utilizes the "
+  ],
+  [
+   "dataclasses",
+   "assigned to afte"
+  ],
+  [
+   "difflib",
+   "d considering bl"
+  ],
+  [
+   "difflib",
+   "which returns a "
+  ],
+  [
+   "statistics",
+   "odd, the middle "
+  ],
+  [
+   "inspect",
+   "get the current "
+  ],
+  [
+   "argparse",
+   "the base class f"
+  ],
+  [
+   "shutil",
+   "e file to create"
+  ],
+  [
+   "argparse",
+   "method returns a"
+  ],
+  [
+   "inspect",
+   "he unwrapping to"
+  ],
+  [
+   "pydoc",
+   "g into a synopsi"
+  ],
+  [
+   "difflib",
+   "y not defined at"
+  ],
+  [
+   "difflib",
+   "output and deal "
+  ],
+  [
+   "inspect",
+   "although if obj "
+  ],
+  [
+   "difflib",
+   "tching pair from"
+  ],
+  [
+   "shutil",
+   "the filename ext"
+  ],
+  [
+   "argparse",
+   "the name of the "
+  ],
+  [
+   "pathlib",
+   "current working "
+  ],
+  [
+   "difflib",
+   "and remaining tu"
+  ],
+  [
+   "textwrap",
+   "ll lines save th"
+  ],
+  [
+   "inspect",
+   "next four argume"
+  ],
+  [
+   "pathlib",
+   " with the stem c"
+  ],
+  [
+   "pydoc",
+   "starts up an int"
+  ],
+  [
+   "shutil",
+   "size used by man"
+  ],
+  [
+   "inspect",
+   "yond that the se"
+  ],
+  [
+   "argparse",
+   "tion is not spec"
+  ],
+  [
+   "argparse",
+   "however, for gre"
+  ],
+  [
+   "statistics",
+   " so that equal v"
+  ],
+  [
+   "calendar",
+   "each row represe"
+  ],
+  [
+   "pydoc",
+   "to show document"
+  ],
+  [
+   "pydoc",
+   "read one line, u"
+  ],
+  [
+   "shutil",
+   "please see the c"
+  ],
+  [
+   "statistics",
+   "plementation det"
+  ],
+  [
+   "statistics",
+   "statisticserror "
+  ],
+  [
+   "difflib",
+   "matches among th"
+  ],
+  [
+   "statistics",
+   "calculated from "
+  ],
+  [
+   "shutil",
+   "nd both onexc an"
+  ],
+  [
+   "difflib",
+   "if so, the first"
+  ],
+  [
+   "pydoc",
+   "format a page he"
+  ],
+  [
+   "inspect",
+   "ion from docstri"
+  ],
+  [
+   "inspect",
+   "parameter is alw"
+  ],
+  [
+   "argparse",
+   "prevent duplicat"
+  ],
+  [
+   "shutil",
+   "user and group c"
+  ],
+  [
+   "statistics",
+   "however, this ma"
+  ],
+  [
+   "difflib",
+   "inputs are lossl"
+  ],
+  [
+   "statistics",
+   "ute the mean and"
+  ],
+  [
+   "difflib",
+   "that similar to "
+  ],
+  [
+   "statistics",
+   "the nearest whol"
+  ],
+  [
+   "pathlib",
+   "wildcard cannot "
+  ],
+  [
+   "statistics",
+   "km, and when tra"
+  ],
+  [
+   "difflib",
+   "usters by elimin"
+  ],
+  [
+   "difflib",
+   "helpers for comp"
+  ],
+  [
+   "statistics",
+   "n of the normal "
+  ],
+  [
+   "statistics",
+   "to avoid recalcu"
+  ],
+  [
+   "statistics",
+   "olated between d"
+  ],
+  [
+   "inspect",
+   "s of context fro"
+  ],
+  [
+   "textwrap",
+   "b is treated as "
+  ],
+  [
+   "shutil",
+   " the exception i"
+  ],
+  [
+   "pathlib",
+   "if the path is a"
+  ],
+  [
+   "statistics",
+   "in one pass, com"
+  ],
+  [
+   "shutil",
+   " copied to the d"
+  ],
+  [
+   "difflib",
+   "then that block "
+  ],
+  [
+   "pydoc",
+   "tion on somethin"
+  ],
+  [
+   "statistics",
+   "aabbbbccddddeeff"
+  ],
+  [
+   "inspect",
+   " callable object"
+  ],
+  [
+   "inspect",
+   "an object passin"
+  ],
+  [
+   "difflib",
+   "the last triple "
+  ],
+  [
+   "inspect",
+   "rce code cannot "
+  ],
+  [
+   "textwrap",
+   "a chunk is eithe"
+  ],
+  [
+   "inspect",
+   "an ordered mutab"
+  ],
+  [
+   "inspect",
+   "bject members an"
+  ],
+  [
+   "calendar",
+   "return weekday o"
+  ],
+  [
+   "statistics",
+   "when the number "
+  ],
+  [
+   "inspect",
+   "ins a frame obje"
+  ],
+  [
+   "argparse",
+   "parsers whose ar"
+  ],
+  [
+   "difflib",
+   "published in the"
+  ],
+  [
+   "statistics",
+   "data into interv"
+  ],
+  [
+   "textwrap",
+   "breaks into the "
+  ],
+  [
+   "statistics",
+   "maximum value is"
+  ],
+  [
+   "inspect",
+   "only arguments a"
+  ],
+  [
+   "difflib",
+   "erves some notio"
+  ],
+  [
+   "statistics",
+   "ng sure the data"
+  ],
+  [
+   "difflib",
+   "o is cubic time "
+  ],
+  [
+   "pydoc",
+   "piled file given"
+  ],
+  [
+   "inspect",
+   "return all membe"
+  ],
+  [
+   "pathlib",
+   "it, and close th"
+  ],
+  [
+   "argparse",
+   "that dispatch to"
+  ],
+  [
+   "dataclasses",
+   "field objects ar"
+  ],
+  [
+   "pathlib",
+   "to it, and close"
+  ],
+  [
+   "pydoc",
+   "on of module doc"
+  ],
+  [
+   "inspect",
+   "globals and loca"
+  ],
+  [
+   "difflib",
+   "be adjacent equa"
+  ],
+  [
+   "shutil",
+   "copy extended fi"
+  ],
+  [
+   "pathlib",
+   "newlines to sepa"
+  ],
+  [
+   "textwrap",
+   "wrap a single pa"
+  ],
+  [
+   "calendar",
+   "lculate unix tim"
+  ],
+  [
+   "difflib",
+   "for two lists of"
+  ],
+  [
+   "argparse",
+   "the name to be u"
+  ],
+  [
+   "pydoc",
+   "ate some text or"
+  ],
+  [
+   "statistics",
+   "le of numeric da"
+  ],
+  [
+   "statistics",
+   " pass it as the "
+  ],
+  [
+   "inspect",
+   "lineno current l"
+  ],
+  [
+   "statistics",
+   "cumulative distr"
+  ],
+  [
+   "argparse",
+   "be defined and p"
+  ],
+  [
+   "argparse",
+   "from one or more"
+  ],
+  [
+   "statistics",
+   "lues receive the"
+  ],
+  [
+   "inspect",
+   "mber of keyword "
+  ],
+  [
+   "statistics",
+   "pvariance popula"
+  ],
+  [
+   "statistics",
+   "when it is even,"
+  ],
+  [
+   "argparse",
+   "example above sh"
+  ],
+  [
+   "inspect",
+   "e of code was fo"
+  ],
+  [
+   "argparse",
+   "the string value"
+  ],
+  [
+   "textwrap",
+   "the main wrappin"
+  ],
+  [
+   "pydoc",
+   "to start an http"
+  ],
+  [
+   "inspect",
+   "ext item from th"
+  ],
+  [
+   "statistics",
+   "for example, dem"
+  ],
+  [
+   "inspect",
+   "icates where in "
+  ],
+  [
+   "statistics",
+   "f data points is"
+  ],
+  [
+   "inspect",
+   "st appears, it c"
+  ],
+  [
+   "inspect",
+   " in argument cli"
+  ],
+  [
+   "pydoc",
+   "tted for display"
+  ],
+  [
+   "shutil",
+   "adata by using h"
+  ],
+  [
+   "inspect",
+   "s a wrapped func"
+  ],
+  [
+   "statistics",
+   "dard deviation o"
+  ],
+  [
+   "shutil",
+   "followed if and "
+  ],
+  [
+   "shutil",
+   "occur, an error "
+  ],
+  [
+   "statistics",
+   "g, perhaps to ch"
+  ],
+  [
+   "inspect",
+   "is a duck type o"
+  ],
+  [
+   "pathlib",
+   "combine this pat"
+  ],
+  [
+   "difflib",
+   " how to turn a i"
+  ],
+  [
+   "inspect",
+   "ions dict, retur"
+  ],
+  [
+   "inspect",
+   " last n paramete"
+  ],
+  [
+   "inspect",
+   "rendered in stan"
+  ],
+  [
+   "pathlib",
+   "rn either a pure"
+  ],
+  [
+   "difflib",
+   "t match in the e"
+  ],
+  [
+   "argparse",
+   ", it should not "
+  ],
+  [
+   "difflib",
+   "he two sequences"
+  ],
+  [
+   "pydoc",
+   "ontext of symbol"
+  ],
+  [
+   "difflib",
+   "are adjacent tri"
+  ],
+  [
+   "pydoc",
+   "module docs for "
+  ],
+  [
+   "pathlib",
+   "directory, use r"
+  ],
+  [
+   "inspect",
+   "ation from live "
+  ],
+  [
+   "statistics",
+   "suppose a car tr"
+  ],
+  [
+   "inspect",
+   "rkw, defaults, k"
+  ],
+  [
+   "statistics",
+   "ranks are conven"
+  ],
+  [
+   "pydoc",
+   "and qualify it w"
+  ],
+  [
+   "statistics",
+   " variance of dat"
+  ],
+  [
+   "difflib",
+   " values and desc"
+  ],
+  [
+   "inspect",
+   "onstants used in"
+  ],
+  [
+   "pydoc",
+   "s a dynamic exte"
+  ],
+  [
+   "pydoc",
+   "or text document"
+  ],
+  [
+   "inspect",
+   "only parameter n"
+  ],
+  [
+   "difflib",
+   "return an upper "
+  ],
+  [
+   "pydoc",
+   "ource file or co"
+  ],
+  [
+   "calendar",
+   " names in the sp"
+  ],
+  [
+   "shutil",
+   "in case none is "
+  ],
+  [
+   "statistics",
+   " mean of the dat"
+  ],
+  [
+   "difflib",
+   "marks start of a"
+  ],
+  [
+   "statistics",
+   "convert value to"
+  ],
+  [
+   "statistics",
+   "ion variance of "
+  ],
+  [
+   "statistics",
+   ", should be the "
+  ],
+  [
+   "inspect",
+   "provide these at"
+  ],
+  [
+   "dataclasses",
+   "ified fields wit"
+  ],
+  [
+   "pathlib",
+   " windows systems"
+  ],
+  [
+   "argparse",
+   "an integer to be"
+  ],
+  [
+   "statistics",
+   "he joint variabi"
+  ],
+  [
+   "statistics",
+   "averages, varian"
+  ],
+  [
+   "calendar",
+   "returns a single"
+  ],
+  [
+   "statistics",
+   "istics of data, "
+  ],
+  [
+   "difflib",
+   "as a rule of thu"
+  ],
+  [
+   "pydoc",
+   "argv to decide w"
+  ],
+  [
+   "pydoc",
+   "the pydoc url ha"
+  ],
+  [
+   "difflib",
+   "none is equivale"
+  ],
+  [
+   "difflib",
+   " for html genera"
+  ],
+  [
+   "difflib",
+   "from line tuple,"
+  ],
+  [
+   "shutil",
+   "an error excepti"
+  ],
+  [
+   "shutil",
+   "directory that s"
+  ],
+  [
+   "pydoc",
+   "ore modules are "
+  ],
+  [
+   "statistics",
+   "s a sample from "
+  ],
+  [
+   "statistics",
+   "correlation pear"
+  ],
+  [
+   "calendar",
+   "month and weekda"
+  ],
+  [
+   "statistics",
+   "is the average s"
+  ],
+  [
+   "inspect",
+   "generator object"
+  ],
+  [
+   "textwrap",
+   "drop leading and"
+  ],
+  [
+   "statistics",
+   "ement between tw"
+  ],
+  [
+   "statistics",
+   "ta values provid"
+  ],
+  [
+   "pydoc",
+   "mentation, given"
+  ],
+  [
+   "difflib",
+   "the longest cont"
+  ],
+  [
+   "pydoc",
+   "nd this thread n"
+  ],
+  [
+   "inspect",
+   "different but eq"
+  ],
+  [
+   "shutil",
+   "cessfully querie"
+  ],
+  [
+   "difflib",
+   " used to create "
+  ],
+  [
+   "shutil",
+   " copying the fil"
+  ],
+  [
+   "calendar",
+   "eap years, false"
+  ],
+  [
+   "difflib",
+   "s as sequences o"
+  ],
+  [
+   "difflib",
+   "puts and outputs"
+  ],
+  [
+   "shutil",
+   "s for archiving "
+  ],
+  [
+   "argparse",
+   "instances of fil"
+  ],
+  [
+   "pathlib",
+   "des classes to r"
+  ],
+  [
+   "pydoc",
+   "tors and bound m"
+  ],
+  [
+   "difflib",
+   "if the sequences"
+  ],
+  [
+   "textwrap",
+   "s its whitespace"
+  ],
+  [
+   "calendar",
+   " first day of mo"
+  ],
+  [
+   "inspect",
+   "on may replace t"
+  ],
+  [
+   "statistics",
+   "normal distribut"
+  ],
+  [
+   "shutil",
+   " relative to tha"
+  ],
+  [
+   "inspect",
+   "is the list of a"
+  ],
+  [
+   "difflib",
+   "whitespace chara"
+  ],
+  [
+   "textwrap",
+   "the maximum widt"
+  ],
+  [
+   "pathlib",
+   "d return this ob"
+  ],
+  [
+   "difflib",
+   "context diffs ar"
+  ],
+  [
+   "pydoc",
+   "idden by setting"
+  ],
+  [
+   "argparse",
+   "note that the di"
+  ],
+  [
+   "statistics",
+   "a, you can pass "
+  ],
+  [
+   "difflib",
+   "is blank or cont"
+  ],
+  [
+   "shutil",
+   "return disk usag"
+  ],
+  [
+   "statistics",
+   "giving arbitrary"
+  ],
+  [
+   "calendar",
+   "lendars have mon"
+  ],
+  [
+   "statistics",
+   "gma are both equ"
+  ],
+  [
+   "difflib",
+   "so if you want t"
+  ],
+  [
+   "argparse",
+   "accepts the same"
+  ],
+  [
+   "statistics",
+   "maldist instance"
+  ],
+  [
+   "pydoc",
+   "guess whether a "
+  ],
+  [
+   "inspect",
+   " names of argume"
+  ],
+  [
+   "difflib",
+   "that treats popu"
+  ],
+  [
+   "argparse",
+   "rings into pytho"
+  ],
+  [
+   "argparse",
+   "re considered im"
+  ],
+  [
+   "pydoc",
+   "errors that occu"
+  ],
+  [
+   "inspect",
+   "zed copy of the "
+  ],
+  [
+   "shutil",
+   "in the list of e"
+  ],
+  [
+   "difflib",
+   "private thread c"
+  ],
+  [
+   "argparse",
+   "ining types of f"
+  ],
+  [
+   "statistics",
+   " is the reciproc"
+  ],
+  [
+   "inspect",
+   "are the names of"
+  ],
+  [
+   "inspect",
+   "next next inner "
+  ],
+  [
+   "inspect",
+   "filename name of"
+  ],
+  [
+   "argparse",
+   "awdescriptionhel"
+  ],
+  [
+   "shutil",
+   "ize cannot be su"
+  ],
+  [
+   "difflib",
+   "matching subsequ"
+  ],
+  [
+   "pydoc",
+   "render in text a"
+  ],
+  [
+   "inspect",
+   "of the caller or"
+  ],
+  [
+   "dataclasses",
+   "other objects ar"
+  ],
+  [
+   "pathlib",
+   "ary order, and t"
+  ],
+  [
+   "statistics",
+   " the geometric m"
+  ],
+  [
+   "argparse",
+   "typically action"
+  ],
+  [
+   "difflib",
+   "indicates if dif"
+  ],
+  [
+   "pydoc",
+   "is is called, de"
+  ],
+  [
+   "statistics",
+   "tion or quantile"
+  ],
+  [
+   "pydoc",
+   "found but an exc"
+  ],
+  [
+   "shutil",
+   "they are convert"
+  ],
+  [
+   "statistics",
+   "on of a random v"
+  ],
+  [
+   "inspect",
+   "properties, gets"
+  ],
+  [
+   "inspect",
+   "names tuple of n"
+  ],
+  [
+   "textwrap",
+   "will convert tha"
+  ],
+  [
+   "pydoc",
+   "write out html d"
+  ],
+  [
+   "calendar",
+   " passed a locale"
+  ],
+  [
+   "argparse",
+   "and provides a s"
+  ],
+  [
+   "shutil",
+   "are used when cr"
+  ],
+  [
+   "argparse",
+   "ing to convert a"
+  ],
+  [
+   "argparse",
+   "what the program"
+  ],
+  [
+   "statistics",
+   "inverse cumulati"
+  ],
+  [
+   "difflib",
+   "e line of text t"
+  ],
+  [
+   "textwrap",
+   "of selected line"
+  ],
+  [
+   "inspect",
+   "if obj is a modu"
+  ],
+  [
+   "argparse",
+   "r tell the parse"
+  ],
+  [
+   "inspect",
+   "defined generato"
+  ],
+  [
+   "shutil",
+   "stination direct"
+  ],
+  [
+   "difflib",
+   "none indicates c"
+  ],
+  [
+   "pydoc",
+   "documents the ob"
+  ],
+  [
+   "difflib",
+   "with a change in"
+  ],
+  [
+   "statistics",
+   "raises a statist"
+  ],
+  [
+   "inspect",
+   "notations dict, "
+  ],
+  [
+   "argparse",
+   "sed by argumentp"
+  ],
+  [
+   "pathlib",
+   "text mode, write"
+  ],
+  [
+   "statistics",
+   "nd argument to a"
+  ],
+  [
+   "shutil",
+   "raised when sour"
+  ],
+  [
+   "statistics",
+   "mean arithmetic "
+  ],
+  [
+   "difflib",
+   "find longest mat"
+  ],
+  [
+   "difflib",
+   "isolate change c"
+  ],
+  [
+   "difflib",
+   "t for at most on"
+  ],
+  [
+   "argparse",
+   "ty by attribute "
+  ],
+  [
+   "difflib",
+   "ine appended to "
+  ],
+  [
+   "statistics",
+   "f their mu and s"
+  ],
+  [
+   "shutil",
+   "ng directory is "
+  ],
+  [
+   "pathlib",
+   "paths and concre"
+  ],
+  [
+   "statistics",
+   "is width of each"
+  ],
+  [
+   "pydoc",
+   "class tree as re"
+  ],
+  [
+   "shutil",
+   "t followed if an"
+  ],
+  [
+   "pydoc",
+   "class for safely"
+  ],
+  [
+   "inspect",
+   "returns a named "
+  ],
+  [
+   "difflib",
+   "es tend to yield"
+  ],
+  [
+   "difflib",
+   "the first sequen"
+  ],
+  [
+   "shutil",
+   "e a directory tr"
+  ],
+  [
+   "textwrap",
+   "so it fits in li"
+  ],
+  [
+   "inspect",
+   "stract base clas"
+  ],
+  [
+   "difflib",
+   "default, an empt"
+  ],
+  [
+   "statistics",
+   "takes values bet"
+  ],
+  [
+   "shutil",
+   "returns an uid, "
+  ],
+  [
+   "argparse",
+   "he default and n"
+  ],
+  [
+   "inspect",
+   "escriptors will "
+  ],
+  [
+   "argparse",
+   "n constructor ar"
+  ],
+  [
+   "difflib",
+   "an adaptive noti"
+  ],
+  [
+   "argparse",
+   "all other classe"
+  ],
+  [
+   "pydoc",
+   "red while trying"
+  ],
+  [
+   "difflib",
+   "and return true "
+  ],
+  [
+   "textwrap",
+   "y changes the on"
+  ],
+  [
+   "shutil",
+   "ost efficient wa"
+  ],
+  [
+   "difflib",
+   "ow how to change"
+  ],
+  [
+   "textwrap",
+   "as an example, t"
+  ],
+  [
+   "shutil",
+   "it is false, the"
+  ],
+  [
+   "pathlib",
+   "make this path a"
+  ],
+  [
+   "inspect",
+   "to clean up docs"
+  ],
+  [
+   "dataclasses",
+   "mically created "
+  ],
+  [
+   "shutil",
+   "there is no such"
+  ],
+  [
+   "shutil",
+   "ay be a director"
+  ],
+  [
+   "argparse",
+   "ws, instances of"
+  ],
+  [
+   "pathlib",
+   "return this obje"
+  ],
+  [
+   "statistics",
+   "usually a better"
+  ],
+  [
+   "statistics",
+   " numeric type th"
+  ],
+  [
+   "textwrap",
+   "ending punctuati"
+  ],
+  [
+   "inspect",
+   "al only argument"
+  ],
+  [
+   "shutil",
+   "returns a list o"
+  ],
+  [
+   "inspect",
+   "e path to the so"
+  ],
+  [
+   "textwrap",
+   "s before further"
+  ],
+  [
+   "calendar",
+   "day number, week"
+  ],
+  [
+   "inspect",
+   " size, in spaces"
+  ],
+  [
+   "pydoc",
+   "escription of th"
+  ],
+  [
+   "argparse",
+   "line arguments t"
+  ],
+  [
+   "pathlib",
+   "this includes th"
+  ],
+  [
+   "inspect",
+   "consts tuple of "
+  ],
+  [
+   "inspect",
+   "methods provide "
+  ],
+  [
+   "inspect",
+   "when an object p"
+  ],
+  [
+   "pydoc",
+   " on a text termi"
+  ],
+  [
+   "inspect",
+   ", globals defaul"
+  ],
+  [
+   "inspect",
+   "o as to represen"
+  ],
+  [
+   "statistics",
+   "numerator, denom"
+  ],
+  [
+   "difflib",
+   "list of lines fr"
+  ],
+  [
+   "calendar",
+   "dar that outputs"
+  ],
+  [
+   "pathlib",
+   "e suffix from th"
+  ],
+  [
+   "statistics",
+   "ommon data point"
+  ],
+  [
+   "textwrap",
+   "in the input tex"
+  ],
+  [
+   "inspect",
+   "the body of the "
+  ],
+  [
+   "shutil",
+   "info describes t"
+  ],
+  [
+   "textwrap",
+   " leading whitesp"
+  ],
+  [
+   "inspect",
+   "kwonlyargcount n"
+  ],
+  [
+   "inspect",
+   "uses this to sto"
+  ],
+  [
+   "difflib",
+   "readable deltas "
+  ],
+  [
+   "difflib",
+   "word is a sequen"
+  ],
+  [
+   "difflib",
+   "when producing t"
+  ],
+  [
+   "statistics",
+   "highest value ha"
+  ],
+  [
+   "statistics",
+   "decimals and fra"
+  ],
+  [
+   "inspect",
+   "arrange the give"
+  ],
+  [
+   "pathlib",
+   "or symlink resol"
+  ],
+  [
+   "pydoc",
+   "display text doc"
+  ],
+  [
+   "difflib",
+   "cidental matches"
+  ],
+  [
+   "textwrap",
+   "e, every tab wil"
+  ],
+  [
+   "statistics",
+   "d sigma is the s"
+  ],
+  [
+   "inspect",
+   "firstlineno numb"
+  ],
+  [
+   "difflib",
+   "e into the secon"
+  ],
+  [
+   "inspect",
+   "mining source co"
+  ],
+  [
+   "pathlib",
+   "ath will return "
+  ],
+  [
+   "difflib",
+   "start earliest i"
+  ],
+  [
+   "inspect",
+   "get the names an"
+  ],
+  [
+   "inspect",
+   "clean up indenta"
+  ],
+  [
+   "difflib",
+   "f matches, this "
+  ],
+  [
+   "statistics",
+   "mean and sum of "
+  ],
+  [
+   "difflib",
+   "s are for filter"
+  ],
+  [
+   "shutil",
+   "ion that caused "
+  ],
+  [
+   "statistics",
+   " data as a fract"
+  ],
+  [
+   "argparse",
+   "ted with this ac"
+  ],
+  [
+   "shutil",
+   " with the source"
+  ],
+  [
+   "difflib",
+   "each triple is o"
+  ],
+  [
+   "statistics",
+   "mean harmonic me"
+  ],
+  [
+   "difflib",
+   "t will be unifor"
+  ],
+  [
+   "statistics",
+   "ngth of a monoto"
+  ],
+  [
+   "argparse",
+   "alue to the opti"
+  ],
+  [
+   "statistics",
+   "s hash equal if "
+  ],
+  [
+   "pathlib",
+   "t working direct"
+  ],
+  [
+   "shutil",
+   "ments to the cal"
+  ],
+  [
+   "pydoc",
+   "dir is left alon"
+  ],
+  [
+   "textwrap",
+   "see textwrapper "
+  ],
+  [
+   "inspect",
+   "code object cont"
+  ],
+  [
+   "inspect",
+   "is attribute is "
+  ],
+  [
+   "difflib",
+   "typically a list"
+  ],
+  [
+   "inspect",
+   "determine the mo"
+  ],
+  [
+   "statistics",
+   "function would a"
+  ],
+  [
+   "shutil",
+   "is a directory t"
+  ],
+  [
+   "statistics",
+   "pt for simple li"
+  ],
+  [
+   "difflib",
+   "compare two sequ"
+  ],
+  [
+   "difflib",
+   " html generation"
+  ],
+  [
+   "dataclasses",
+   "accepts a datacl"
+  ],
+  [
+   "argparse",
+   "ference between "
+  ],
+  [
+   "dataclasses",
+   "all fields are k"
+  ],
+  [
+   "inspect",
+   "default, conting"
+  ],
+  [
+   "calendar",
+   "the iterator wil"
+  ],
+  [
+   "inspect",
+   "returns a new di"
+  ],
+  [
+   "shutil",
+   "is the callable "
+  ],
+  [
+   "statistics",
+   "are assumed to b"
+  ],
+  [
+   "statistics",
+   "the strength and"
+  ],
+  [
+   "difflib",
+   "e pieces of the "
+  ],
+  [
+   "pathlib",
+   "rs and newlines "
+  ],
+  [
+   "textwrap",
+   "d, not whitespac"
+  ],
+  [
+   "statistics",
+   "may lead to inva"
+  ],
+  [
+   "difflib",
+   "st, it is conver"
+  ],
+  [
+   "pathlib",
+   "is the reverse o"
+  ],
+  [
+   "calendar",
+   "provides data to"
+  ],
+  [
+   "inspect",
+   "overall signatur"
+  ],
+  [
+   "pydoc",
+   "returns true if "
+  ],
+  [
+   "textwrap",
+   "eturning a list "
+  ],
+  [
+   "pydoc",
+   "trary unused por"
+  ],
+  [
+   "pydoc",
+   "omit part of a s"
+  ],
+  [
+   "inspect",
+   "e object is a mo"
+  ],
+  [
+   "dataclasses",
+   "if slots is true"
+  ],
+  [
+   "difflib",
+   "generate the del"
+  ],
+  [
+   "inspect",
+   "ule that an obje"
+  ],
+  [
+   "shutil",
+   "hen searching fo"
+  ],
+  [
+   "argparse",
+   "the created obje"
+  ],
+  [
+   "argparse",
+   "y argumentparser"
+  ],
+  [
+   "pydoc",
+   "a class tree as "
+  ],
+  [
+   "textwrap",
+   "consist solely o"
+  ],
+  [
+   "argparse",
+   " as object names"
+  ],
+  [
+   "argparse",
+   "the default valu"
+  ],
+  [
+   "argparse",
+   "value will be pr"
+  ],
+  [
+   "textwrap",
+   "which has one to"
+  ],
+  [
+   "argparse",
+   "the following is"
+  ],
+  [
+   "inspect",
+   "urce or compiled"
+  ],
+  [
+   "inspect",
+   "partially maps t"
+  ],
+  [
+   "argparse",
+   "instead of the a"
+  ],
+  [
+   "inspect",
+   " variables to th"
+  ],
+  [
+   "pydoc",
+   "to search for a "
+  ],
+  [
+   "inspect",
+   "ard python synta"
+  ],
+  [
+   "statistics",
+   "used for rescali"
+  ],
+  [
+   "inspect",
+   " and other types"
+  ],
+  [
+   "shutil",
+   "s unable to hand"
+  ],
+  [
+   "difflib",
+   "note that differ"
+  ],
+  [
+   "difflib",
+   "is via the write"
+  ],
+  [
+   "statistics",
+   "bes relationship"
+  ],
+  [
+   "difflib",
+   "te a differ obje"
+  ],
+  [
+   "argparse",
+   "if you override "
+  ],
+  [
+   "inspect",
+   "ts are the corre"
+  ],
+  [
+   "statistics",
+   "the linear regre"
+  ],
+  [
+   "difflib",
+   "l find the longe"
+  ],
+  [
+   "difflib",
+   "py for an exampl"
+  ],
+  [
+   "shutil",
+   "if we should add"
+  ],
+  [
+   "statistics",
+   "d simple linear "
+  ],
+  [
+   "statistics",
+   "valued numbers, "
+  ],
+  [
+   "pathlib",
+   "purepath represe"
+  ],
+  [
+   "shutil",
+   "checks what gets"
+  ],
+  [
+   "inspect",
+   "rived from the c"
+  ],
+  [
+   "pydoc",
+   "rver is really s"
+  ],
+  [
+   "argparse",
+   "default values t"
+  ],
+  [
+   "calendar",
+   "ay as the first "
+  ],
+  [
+   "shutil",
+   "g to do a kind o"
+  ],
+  [
+   "difflib",
+   "rs of sequences "
+  ],
+  [
+   "inspect",
+   "freevars tuple o"
+  ],
+  [
+   "calendar",
+   "return a weekday"
+  ],
+  [
+   "difflib",
+   "up anywhere poss"
+  ],
+  [
+   "statistics",
+   "between two norm"
+  ],
+  [
+   "shutil",
+   "fileerror will b"
+  ],
+  [
+   "pydoc",
+   "th a module name"
+  ]
+ ],
+ [
+  [
+   "enum",
+   "r, false otherwi"
+  ],
+  [
+   "ipaddress",
+   "e dns pointer na"
+  ],
+  [
+   "tarfile",
+   "buffer, a socket"
+  ],
+  [
+   "ipaddress",
+   "the supernet con"
+  ],
+  [
+   "enum",
+   "but access to an"
+  ],
+  [
+   "tarfile",
+   "small proxy clas"
+  ],
+  [
+   "configparser",
+   "s string interpo"
+  ],
+  [
+   "ipaddress",
+   "ot a valid netma"
+  ],
+  [
+   "configparser",
+   " passed in the i"
+  ],
+  [
+   "ipaddress",
+   "a true network a"
+  ],
+  [
+   "configparser",
+   "citly converting"
+  ],
+  [
+   "configparser",
+   "e required synta"
+  ],
+  [
+   "ipaddress",
+   " a string in dot"
+  ],
+  [
+   "enum",
+   " order and ensur"
+  ],
+  [
+   "tarfile",
+   "vailable compres"
+  ],
+  [
+   "configparser",
+   "a multiline opti"
+  ],
+  [
+   "configparser",
+   "ption is repeate"
+  ],
+  [
+   "tarfile",
+   "to append data t"
+  ],
+  [
+   "enum",
+   " reference its m"
+  ],
+  [
+   "fractions",
+   "format this frac"
+  ],
+  [
+   "fractions",
+   "the numerator de"
+  ],
+  [
+   "configparser",
+   "home directory, "
+  ],
+  [
+   "ipaddress",
+   "ated to the addr"
+  ],
+  [
+   "configparser",
+   " return values, "
+  ],
+  [
+   "fractions",
+   "the six standard"
+  ],
+  [
+   "ipaddress",
+   "ss is a loopback"
+  ],
+  [
+   "enum",
+   "enum creation ca"
+  ],
+  [
+   "tarfile",
+   "way, prepend a p"
+  ],
+  [
+   "enum",
+   "returns public m"
+  ],
+  [
+   "configparser",
+   "ection or option"
+  ],
+  [
+   "configparser",
+   "read configurati"
+  ],
+  [
+   "ipaddress",
+   "nto a prefix len"
+  ],
+  [
+   "tarfile",
+   "wo checksums, un"
+  ],
+  [
+   "tarfile",
+   "number to a numb"
+  ],
+  [
+   "tarfile",
+   "he file is alrea"
+  ],
+  [
+   "tarfile",
+   "e tarinfo object"
+  ],
+  [
+   "fractions",
+   "mber of signific"
+  ],
+  [
+   "configparser",
+   " a single file, "
+  ],
+  [
+   "ipaddress",
+   "hods are used by"
+  ],
+  [
+   "fractions",
+   "in the special c"
+  ],
+  [
+   "ipaddress",
+   "collapse a list "
+  ],
+  [
+   "ipaddress",
+   "if the first and"
+  ],
+  [
+   "enum",
+   "is the value of "
+  ],
+  [
+   "configparser",
+   "al empty lines o"
+  ],
+  [
+   "enum",
+   "ecution and fina"
+  ],
+  [
+   "configparser",
+   "esent in the sec"
+  ],
+  [
+   "configparser",
+   "strings, the val"
+  ],
+  [
+   "configparser",
+   "ation raises thi"
+  ],
+  [
+   "ipaddress",
+   "er, the ip addre"
+  ],
+  [
+   "configparser",
+   "creates a view o"
+  ],
+  [
+   "configparser",
+   " the dictionary "
+  ],
+  [
+   "enum",
+   "extra bits are d"
+  ],
+  [
+   "zipfile",
+   "you can specify "
+  ],
+  [
+   "fractions",
+   "knowledge of fra"
+  ],
+  [
+   "configparser",
+   "than the first l"
+  ],
+  [
+   "configparser",
+   "ections, lead by"
+  ],
+  [
+   "tarfile",
+   "a filename or a "
+  ],
+  [
+   "tarfile",
+   "write string s t"
+  ],
+  [
+   "configparser",
+   "reading, includi"
+  ],
+  [
+   "enum",
+   "ough an enum mem"
+  ],
+  [
+   "fractions",
+   "helper for compa"
+  ],
+  [
+   "ipaddress",
+   "return convenien"
+  ],
+  [
+   "zipfile",
+   "he correct file "
+  ],
+  [
+   "tarfile",
+   "an appropriate t"
+  ],
+  [
+   "ipaddress",
+   "a string represe"
+  ],
+  [
+   "zipfile",
+   "s and check the "
+  ],
+  [
+   "ipaddress",
+   "not ip addresses"
+  ],
+  [
+   "enum",
+   " member names ar"
+  ],
+  [
+   "configparser",
+   "iterable, return"
+  ],
+  [
+   "configparser",
+   "ementing interpo"
+  ],
+  [
+   "ipaddress",
+   "e summarized ipv"
+  ],
+  [
+   "ipaddress",
+   "nteger for compa"
+  ],
+  [
+   "zipfile",
+   " exception when "
+  ],
+  [
+   "tarfile",
+   "sed and not the "
+  ],
+  [
+   "tarfile",
+   "in the archive, "
+  ],
+  [
+   "tarfile",
+   "ield which is tr"
+  ],
+  [
+   "ipaddress",
+   "lly reachable by"
+  ],
+  [
+   "tarfile",
+   "if this function"
+  ],
+  [
+   "zipfile",
+   "is the password "
+  ],
+  [
+   "tarfile",
+   "bers in the arch"
+  ],
+  [
+   "tarfile",
+   "read through the"
+  ],
+  [
+   "ipaddress",
+   "a string or inte"
+  ],
+  [
+   "tarfile",
+   "which will be di"
+  ],
+  [
+   "tarfile",
+   "read from and wr"
+  ],
+  [
+   "ipaddress",
+   "t sortable by de"
+  ],
+  [
+   "configparser",
+   " value for the g"
+  ],
+  [
+   "tarfile",
+   "ch based on name"
+  ],
+  [
+   "zipfile",
+   "iven compression"
+  ],
+  [
+   "fractions",
+   "t subclass a con"
+  ],
+  [
+   "tarfile",
+   "e given attribut"
+  ],
+  [
+   "enum",
+   "amespace only ch"
+  ],
+  [
+   "tarfile",
+   "an exception if "
+  ],
+  [
+   "fractions",
+   "nal number, exac"
+  ],
+  [
+   "ipaddress",
+   "for public netwo"
+  ],
+  [
+   "configparser",
+   " exception only "
+  ],
+  [
+   "enum",
+   "safety checks ar"
+  ],
+  [
+   "fractions",
+   "ed not be relati"
+  ],
+  [
+   "zipfile",
+   "ewly added to th"
+  ],
+  [
+   "ipaddress",
+   "mbination of bot"
+  ],
+  [
+   "enum",
+   "a string contain"
+  ],
+  [
+   "configparser",
+   " dictionaries wi"
+  ],
+  [
+   "enum",
+   "s all enum membe"
+  ],
+  [
+   "configparser",
+   "e configuration "
+  ],
+  [
+   "ipaddress",
+   "summarize a netw"
+  ],
+  [
+   "enum",
+   "members to the e"
+  ],
+  [
+   "tarfile",
+   "process an exten"
+  ],
+  [
+   "ipaddress",
+   "addresses as def"
+  ],
+  [
+   "configparser",
+   "attribute, the s"
+  ],
+  [
+   "fractions",
+   " the types of bo"
+  ],
+  [
+   "enum",
+   "member into an i"
+  ],
+  [
+   "enum",
+   "y members they h"
+  ],
+  [
+   "tarfile",
+   "return a deep co"
+  ],
+  [
+   "zipfile",
+   "arg is none rath"
+  ],
+  [
+   "configparser",
+   "tax on the value"
+  ],
+  [
+   "fractions",
+   "hich is a subtyp"
+  ],
+  [
+   "tarfile",
+   "mode, two finish"
+  ],
+  [
+   "tarfile",
+   "their name ends "
+  ],
+  [
+   "fractions",
+   "or internal use "
+  ],
+  [
+   "configparser",
+   "defaults passed "
+  ],
+  [
+   "configparser",
+   "in a single inpu"
+  ],
+  [
+   "fractions",
+   "operator and a f"
+  ],
+  [
+   "configparser",
+   "each option in t"
+  ],
+  [
+   "configparser",
+   "rawconfigparser "
+  ],
+  [
+   "configparser",
+   "g section names,"
+  ],
+  [
+   "enum",
+   "only view of the"
+  ],
+  [
+   "ipaddress",
+   "ip versions are "
+  ],
+  [
+   "zipfile",
+   "e by checking th"
+  ],
+  [
+   "zipfile",
+   "returns buffered"
+  ]
+ ]
+]

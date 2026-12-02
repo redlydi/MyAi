@@ -1,0 +1,24 @@
+{
+  "text": "objects are also the string with the string with the string object is a single termined in the s",
+  "rounds": [
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    7,
+    8,
+    8,
+    8
+  ],
+  "stream_s": 0.031774898000094254,
+  "parallel_s": 0.16061363500011794,
+  "weights": "weights/affine-atlas-2-final.pt",
+  "prompt": "The function ",
+  "size": 8,
+  "limit": 96,
+  "save": "results/parallel.json"
+}

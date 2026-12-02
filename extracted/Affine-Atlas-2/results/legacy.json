@@ -1,0 +1,66 @@
+{
+  "Atlas2": {
+    "model": "Atlas2",
+    "seed": 19,
+    "fit_s": 0.03694394000012835,
+    "qps": 3432.1223268259064,
+    "bytes": 1614,
+    "peak_rss_mib": 212.1796875,
+    "exact": 0.0,
+    "char": 0.03125,
+    "rejected": 0,
+    "example": [
+      "r, false otherwi",
+      [
+        32,
+        0,
+        0,
+        0
+      ]
+    ]
+  },
+  "4gram": {
+    "model": "4gram",
+    "seed": 19,
+    "fit_s": 0.008267877999969642,
+    "qps": 97748.27679867404,
+    "bytes": 49096,
+    "peak_rss_mib": 212.1796875,
+    "exact": 0.0703125,
+    "char": 0.26953125,
+    "rejected": 0,
+    "example": [
+      "r, false otherwi",
+      [
+        101,
+        32,
+        115,
+        111
+      ]
+    ]
+  },
+  "consensus": {
+    "exact": 0.0859375,
+    "char": 0.28515625
+  },
+  "atlas_edge": {
+    "exact": 0.0625,
+    "char": 0.228515625
+  },
+  "atlas": {
+    "exact": 0.03125,
+    "char": 0.240234375
+  },
+  "transformer": {
+    "exact": 0.0390625,
+    "char": 0.2578125
+  },
+  "gru": {
+    "exact": 0.0703125,
+    "char": 0.255859375
+  },
+  "ssm": {
+    "exact": 0.0390625,
+    "char": 0.234375
+  }
+}

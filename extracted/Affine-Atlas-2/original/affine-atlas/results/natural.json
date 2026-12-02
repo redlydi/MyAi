@@ -1,0 +1,302 @@
+[
+  {
+    "model": "Atlas2",
+    "seed": 19,
+    "fit_s": 0.025266857000019627,
+    "qps": 3860.5913907207123,
+    "bytes": 1614,
+    "peak_rss_mib": 22.56640625,
+    "exact": 0.0,
+    "char": 0.03125,
+    "rejected": 0,
+    "example": [
+      "r, false otherwi",
+      [
+        32,
+        0,
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "model": "TableCSP",
+    "seed": 19,
+    "fit_s": 0.010083093000048393,
+    "qps": 15566.553217325116,
+    "bytes": 5301,
+    "peak_rss_mib": 22.5703125,
+    "exact": 0.0,
+    "char": 0.162109375,
+    "rejected": 0,
+    "example": [
+      "r, false otherwi",
+      [
+        32,
+        32,
+        32,
+        32
+      ]
+    ]
+  },
+  {
+    "model": "4gram",
+    "seed": 19,
+    "fit_s": 0.008001354000043648,
+    "qps": 103961.33288611028,
+    "bytes": 49096,
+    "peak_rss_mib": 24.1875,
+    "exact": 0.0703125,
+    "char": 0.26953125,
+    "rejected": 0,
+    "example": [
+      "r, false otherwi",
+      [
+        101,
+        32,
+        115,
+        111
+      ]
+    ]
+  },
+  {
+    "model": "BiGRU",
+    "seed": 19,
+    "fit_s": 1.6654417309999872,
+    "qps": 1115.828557231263,
+    "bytes": 16200,
+    "peak_rss_mib": 26.8203125,
+    "exact": 0.0,
+    "char": 0.087890625,
+    "rejected": 0,
+    "example": [
+      "r, false otherwi",
+      [
+        101,
+        32,
+        100,
+        100
+      ]
+    ]
+  },
+  {
+    "model": "Transformer",
+    "seed": 19,
+    "fit_s": 0.7280789299999242,
+    "qps": 9361.723540063409,
+    "bytes": 11336,
+    "peak_rss_mib": 26.94140625,
+    "exact": 0.0,
+    "char": 0.03515625,
+    "rejected": 0,
+    "example": [
+      "r, false otherwi",
+      [
+        101,
+        101,
+        96,
+        96
+      ]
+    ]
+  },
+  {
+    "model": "Atlas2",
+    "seed": 53,
+    "fit_s": 0.024527572000010878,
+    "qps": 3986.0788686758665,
+    "bytes": 1614,
+    "peak_rss_mib": 22.56640625,
+    "exact": 0.0,
+    "char": 0.03125,
+    "rejected": 0,
+    "example": [
+      "r, false otherwi",
+      [
+        32,
+        0,
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "model": "TableCSP",
+    "seed": 53,
+    "fit_s": 0.00950404000002436,
+    "qps": 16477.703028626678,
+    "bytes": 5301,
+    "peak_rss_mib": 22.56640625,
+    "exact": 0.0,
+    "char": 0.162109375,
+    "rejected": 0,
+    "example": [
+      "r, false otherwi",
+      [
+        32,
+        32,
+        32,
+        32
+      ]
+    ]
+  },
+  {
+    "model": "4gram",
+    "seed": 53,
+    "fit_s": 0.008402954999951362,
+    "qps": 116669.73532336514,
+    "bytes": 49096,
+    "peak_rss_mib": 24.19921875,
+    "exact": 0.0703125,
+    "char": 0.26953125,
+    "rejected": 0,
+    "example": [
+      "r, false otherwi",
+      [
+        101,
+        32,
+        115,
+        111
+      ]
+    ]
+  },
+  {
+    "model": "BiGRU",
+    "seed": 53,
+    "fit_s": 1.6598175450000099,
+    "qps": 1075.4293637026751,
+    "bytes": 16200,
+    "peak_rss_mib": 26.6875,
+    "exact": 0.0,
+    "char": 0.0546875,
+    "rejected": 0,
+    "example": [
+      "r, false otherwi",
+      [
+        101,
+        32,
+        99,
+        101
+      ]
+    ]
+  },
+  {
+    "model": "Transformer",
+    "seed": 53,
+    "fit_s": 0.7825463839999429,
+    "qps": 9452.523849708861,
+    "bytes": 11336,
+    "peak_rss_mib": 26.94140625,
+    "exact": 0.0,
+    "char": 0.03515625,
+    "rejected": 0,
+    "example": [
+      "r, false otherwi",
+      [
+        96,
+        101,
+        96,
+        96
+      ]
+    ]
+  },
+  {
+    "model": "Atlas2",
+    "seed": 97,
+    "fit_s": 0.024738767000030748,
+    "qps": 3862.3248944782135,
+    "bytes": 1614,
+    "peak_rss_mib": 22.5703125,
+    "exact": 0.0,
+    "char": 0.03125,
+    "rejected": 0,
+    "example": [
+      "r, false otherwi",
+      [
+        32,
+        0,
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "model": "TableCSP",
+    "seed": 97,
+    "fit_s": 0.009030452000047262,
+    "qps": 16488.980723369175,
+    "bytes": 5301,
+    "peak_rss_mib": 22.5703125,
+    "exact": 0.0,
+    "char": 0.162109375,
+    "rejected": 0,
+    "example": [
+      "r, false otherwi",
+      [
+        32,
+        32,
+        32,
+        32
+      ]
+    ]
+  },
+  {
+    "model": "4gram",
+    "seed": 97,
+    "fit_s": 0.006569118000015806,
+    "qps": 126540.23188941488,
+    "bytes": 49096,
+    "peak_rss_mib": 24.1953125,
+    "exact": 0.0703125,
+    "char": 0.26953125,
+    "rejected": 0,
+    "example": [
+      "r, false otherwi",
+      [
+        101,
+        32,
+        115,
+        111
+      ]
+    ]
+  },
+  {
+    "model": "BiGRU",
+    "seed": 97,
+    "fit_s": 1.581198079999922,
+    "qps": 1150.8694859425145,
+    "bytes": 16200,
+    "peak_rss_mib": 26.81640625,
+    "exact": 0.0,
+    "char": 0.103515625,
+    "rejected": 0,
+    "example": [
+      "r, false otherwi",
+      [
+        101,
+        96,
+        100,
+        101
+      ]
+    ]
+  },
+  {
+    "model": "Transformer",
+    "seed": 97,
+    "fit_s": 0.7783369829999174,
+    "qps": 9365.736929501467,
+    "bytes": 11336,
+    "peak_rss_mib": 26.94921875,
+    "exact": 0.0,
+    "char": 0.033203125,
+    "rejected": 0,
+    "example": [
+      "r, false otherwi",
+      [
+        101,
+        98,
+        96,
+        101
+      ]
+    ]
+  }
+]

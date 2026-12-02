@@ -1,0 +1,86 @@
+{
+  "100k": {
+    "kind": "consensus",
+    "d": 72,
+    "ff": 128,
+    "layers": 2,
+    "params": 99184,
+    "weights_gb": 0.000198368,
+    "adam_gb": 0.001586944,
+    "example_tokens": 1983680,
+    "approx_flop": 1153454376960,
+    "stream_mib": 0.011260986328125
+  },
+  "1m": {
+    "kind": "consensus",
+    "d": 168,
+    "ff": 368,
+    "layers": 4,
+    "params": 1000064,
+    "weights_gb": 0.002000128,
+    "adam_gb": 0.016001024,
+    "example_tokens": 20001280,
+    "approx_flop": 118749999513600,
+    "stream_mib": 0.05255126953125
+  },
+  "10m": {
+    "kind": "consensus",
+    "d": 376,
+    "ff": 888,
+    "layers": 8,
+    "params": 10010208,
+    "weights_gb": 0.020020416,
+    "adam_gb": 0.160163328,
+    "example_tokens": 200204160,
+    "approx_flop": 11968102180270080,
+    "stream_mib": 0.2352294921875
+  },
+  "100m": {
+    "kind": "consensus",
+    "d": 984,
+    "ff": 2248,
+    "layers": 12,
+    "params": 100001376,
+    "weights_gb": 0.200002752,
+    "adam_gb": 1.600022016,
+    "example_tokens": 2000027520,
+    "approx_flop": 1197843618101391360,
+    "stream_mib": 0.92340087890625
+  },
+  "1b": {
+    "kind": "consensus",
+    "d": 2328,
+    "ff": 4280,
+    "layers": 24,
+    "params": 999978720,
+    "weights_gb": 1.99995744,
+    "adam_gb": 15.99965952,
+    "example_tokens": 19999574400,
+    "approx_flop": 119894849543307571200,
+    "stream_mib": 4.3692626953125
+  },
+  "7b": {
+    "kind": "consensus",
+    "d": 5112,
+    "ff": 11160,
+    "layers": 32,
+    "params": 6999973344,
+    "weights_gb": 13.999946688,
+    "adam_gb": 111.999573504,
+    "example_tokens": 139999466880,
+    "approx_flop": 5877860319742668042240,
+    "stream_mib": 12.79248046875
+  },
+  "13b": {
+    "kind": "consensus",
+    "d": 6288,
+    "ff": 13256,
+    "layers": 40,
+    "params": 12999964160,
+    "weights_gb": 25.99992832,
+    "adam_gb": 207.99942656,
+    "example_tokens": 259999283200,
+    "approx_flop": 20273940577191267532800,
+    "stream_mib": 19.669189453125
+  }
+}

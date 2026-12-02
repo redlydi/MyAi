@@ -1,0 +1,1407 @@
+{
+  "gradients": [
+    [
+      "BiGRU",
+      1.862645149230957e-08
+    ],
+    [
+      "Transformer",
+      7.823490150160595e-07
+    ]
+  ],
+  "brute_systems": 540,
+  "archive": [
+    {
+      "added": 0,
+      "old_exact": 1.0,
+      "old_without_anchors": 1.0,
+      "added_free_coords": 0,
+      "elapsed_s": 0.045559672999957,
+      "bases": 13,
+      "basis_rows": 32,
+      "keys": 96,
+      "anchor_bits": 0
+    },
+    {
+      "added": 1,
+      "old_exact": 1.0,
+      "old_without_anchors": 0.0,
+      "added_free_coords": 1056,
+      "elapsed_s": 0.08342629699995996,
+      "bases": 13,
+      "basis_rows": 37,
+      "keys": 97,
+      "anchor_bits": 1067
+    },
+    {
+      "added": 7,
+      "old_exact": 1.0,
+      "old_without_anchors": 0.0,
+      "added_free_coords": 97,
+      "elapsed_s": 0.12169136199997865,
+      "bases": 13,
+      "basis_rows": 41,
+      "keys": 104,
+      "anchor_bits": 1248
+    },
+    {
+      "added": 24,
+      "old_exact": 1.0,
+      "old_without_anchors": 0.0,
+      "added_free_coords": 0,
+      "elapsed_s": 0.15997155900004145,
+      "bases": 13,
+      "basis_rows": 41,
+      "keys": 128,
+      "anchor_bits": 1536
+    }
+  ],
+  "learning_curve": [
+    {
+      "seed": 811,
+      "task": "add",
+      "n": 2,
+      "model": "Atlas2",
+      "exact": 0.0
+    },
+    {
+      "seed": 811,
+      "task": "add",
+      "n": 2,
+      "model": "TableCSP",
+      "exact": 0.0
+    },
+    {
+      "seed": 811,
+      "task": "add",
+      "n": 4,
+      "model": "Atlas2",
+      "exact": 0.45
+    },
+    {
+      "seed": 811,
+      "task": "add",
+      "n": 4,
+      "model": "TableCSP",
+      "exact": 0.0
+    },
+    {
+      "seed": 811,
+      "task": "add",
+      "n": 8,
+      "model": "Atlas2",
+      "exact": 0.6
+    },
+    {
+      "seed": 811,
+      "task": "add",
+      "n": 8,
+      "model": "TableCSP",
+      "exact": 0.125
+    },
+    {
+      "seed": 811,
+      "task": "add",
+      "n": 16,
+      "model": "Atlas2",
+      "exact": 0.8
+    },
+    {
+      "seed": 811,
+      "task": "add",
+      "n": 16,
+      "model": "TableCSP",
+      "exact": 0.8
+    },
+    {
+      "seed": 811,
+      "task": "add",
+      "n": 32,
+      "model": "Atlas2",
+      "exact": 1.0
+    },
+    {
+      "seed": 811,
+      "task": "add",
+      "n": 32,
+      "model": "TableCSP",
+      "exact": 1.0
+    },
+    {
+      "seed": 811,
+      "task": "add",
+      "n": 96,
+      "model": "Atlas2",
+      "exact": 1.0
+    },
+    {
+      "seed": 811,
+      "task": "add",
+      "n": 96,
+      "model": "TableCSP",
+      "exact": 1.0
+    },
+    {
+      "seed": 811,
+      "task": "compose",
+      "n": 2,
+      "model": "Atlas2",
+      "exact": 0.0
+    },
+    {
+      "seed": 811,
+      "task": "compose",
+      "n": 2,
+      "model": "TableCSP",
+      "exact": 0.0
+    },
+    {
+      "seed": 811,
+      "task": "compose",
+      "n": 4,
+      "model": "Atlas2",
+      "exact": 0.0
+    },
+    {
+      "seed": 811,
+      "task": "compose",
+      "n": 4,
+      "model": "TableCSP",
+      "exact": 0.0
+    },
+    {
+      "seed": 811,
+      "task": "compose",
+      "n": 8,
+      "model": "Atlas2",
+      "exact": 0.425
+    },
+    {
+      "seed": 811,
+      "task": "compose",
+      "n": 8,
+      "model": "TableCSP",
+      "exact": 0.0
+    },
+    {
+      "seed": 811,
+      "task": "compose",
+      "n": 16,
+      "model": "Atlas2",
+      "exact": 0.5875
+    },
+    {
+      "seed": 811,
+      "task": "compose",
+      "n": 16,
+      "model": "TableCSP",
+      "exact": 0.025
+    },
+    {
+      "seed": 811,
+      "task": "compose",
+      "n": 32,
+      "model": "Atlas2",
+      "exact": 0.7375
+    },
+    {
+      "seed": 811,
+      "task": "compose",
+      "n": 32,
+      "model": "TableCSP",
+      "exact": 0.6875
+    },
+    {
+      "seed": 811,
+      "task": "compose",
+      "n": 96,
+      "model": "Atlas2",
+      "exact": 1.0
+    },
+    {
+      "seed": 811,
+      "task": "compose",
+      "n": 96,
+      "model": "TableCSP",
+      "exact": 1.0
+    },
+    {
+      "seed": 811,
+      "task": "text",
+      "n": 2,
+      "model": "Atlas2",
+      "exact": 0.0
+    },
+    {
+      "seed": 811,
+      "task": "text",
+      "n": 2,
+      "model": "TableCSP",
+      "exact": 0.0
+    },
+    {
+      "seed": 811,
+      "task": "text",
+      "n": 4,
+      "model": "Atlas2",
+      "exact": 0.125
+    },
+    {
+      "seed": 811,
+      "task": "text",
+      "n": 4,
+      "model": "TableCSP",
+      "exact": 0.125
+    },
+    {
+      "seed": 811,
+      "task": "text",
+      "n": 8,
+      "model": "Atlas2",
+      "exact": 0.125
+    },
+    {
+      "seed": 811,
+      "task": "text",
+      "n": 8,
+      "model": "TableCSP",
+      "exact": 0.125
+    },
+    {
+      "seed": 811,
+      "task": "text",
+      "n": 16,
+      "model": "Atlas2",
+      "exact": 1.0
+    },
+    {
+      "seed": 811,
+      "task": "text",
+      "n": 16,
+      "model": "TableCSP",
+      "exact": 1.0
+    },
+    {
+      "seed": 811,
+      "task": "text",
+      "n": 32,
+      "model": "Atlas2",
+      "exact": 1.0
+    },
+    {
+      "seed": 811,
+      "task": "text",
+      "n": 32,
+      "model": "TableCSP",
+      "exact": 1.0
+    },
+    {
+      "seed": 811,
+      "task": "text",
+      "n": 96,
+      "model": "Atlas2",
+      "exact": 1.0
+    },
+    {
+      "seed": 811,
+      "task": "text",
+      "n": 96,
+      "model": "TableCSP",
+      "exact": 1.0
+    },
+    {
+      "seed": 811,
+      "task": "reverse",
+      "n": 2,
+      "model": "Atlas2",
+      "exact": 0.0
+    },
+    {
+      "seed": 811,
+      "task": "reverse",
+      "n": 2,
+      "model": "TableCSP",
+      "exact": 0.0
+    },
+    {
+      "seed": 811,
+      "task": "reverse",
+      "n": 4,
+      "model": "Atlas2",
+      "exact": 0.0
+    },
+    {
+      "seed": 811,
+      "task": "reverse",
+      "n": 4,
+      "model": "TableCSP",
+      "exact": 0.0
+    },
+    {
+      "seed": 811,
+      "task": "reverse",
+      "n": 8,
+      "model": "Atlas2",
+      "exact": 0.0
+    },
+    {
+      "seed": 811,
+      "task": "reverse",
+      "n": 8,
+      "model": "TableCSP",
+      "exact": 0.0
+    },
+    {
+      "seed": 811,
+      "task": "reverse",
+      "n": 16,
+      "model": "Atlas2",
+      "exact": 0.0
+    },
+    {
+      "seed": 811,
+      "task": "reverse",
+      "n": 16,
+      "model": "TableCSP",
+      "exact": 0.0
+    },
+    {
+      "seed": 811,
+      "task": "reverse",
+      "n": 32,
+      "model": "Atlas2",
+      "exact": 0.0
+    },
+    {
+      "seed": 811,
+      "task": "reverse",
+      "n": 32,
+      "model": "TableCSP",
+      "exact": 0.0
+    },
+    {
+      "seed": 811,
+      "task": "reverse",
+      "n": 96,
+      "model": "Atlas2",
+      "exact": 0.0
+    },
+    {
+      "seed": 811,
+      "task": "reverse",
+      "n": 96,
+      "model": "TableCSP",
+      "exact": 0.0
+    },
+    {
+      "seed": 811,
+      "task": "parity",
+      "n": 2,
+      "model": "Atlas2",
+      "exact": 0.0625
+    },
+    {
+      "seed": 811,
+      "task": "parity",
+      "n": 2,
+      "model": "TableCSP",
+      "exact": 0.1625
+    },
+    {
+      "seed": 811,
+      "task": "parity",
+      "n": 4,
+      "model": "Atlas2",
+      "exact": 0.4125
+    },
+    {
+      "seed": 811,
+      "task": "parity",
+      "n": 4,
+      "model": "TableCSP",
+      "exact": 0.4125
+    },
+    {
+      "seed": 811,
+      "task": "parity",
+      "n": 8,
+      "model": "Atlas2",
+      "exact": 1.0
+    },
+    {
+      "seed": 811,
+      "task": "parity",
+      "n": 8,
+      "model": "TableCSP",
+      "exact": 1.0
+    },
+    {
+      "seed": 811,
+      "task": "parity",
+      "n": 16,
+      "model": "Atlas2",
+      "exact": 1.0
+    },
+    {
+      "seed": 811,
+      "task": "parity",
+      "n": 16,
+      "model": "TableCSP",
+      "exact": 1.0
+    },
+    {
+      "seed": 811,
+      "task": "parity",
+      "n": 32,
+      "model": "Atlas2",
+      "exact": 1.0
+    },
+    {
+      "seed": 811,
+      "task": "parity",
+      "n": 32,
+      "model": "TableCSP",
+      "exact": 1.0
+    },
+    {
+      "seed": 811,
+      "task": "parity",
+      "n": 96,
+      "model": "Atlas2",
+      "exact": 1.0
+    },
+    {
+      "seed": 811,
+      "task": "parity",
+      "n": 96,
+      "model": "TableCSP",
+      "exact": 1.0
+    },
+    {
+      "seed": 907,
+      "task": "add",
+      "n": 2,
+      "model": "Atlas2",
+      "exact": 0.0
+    },
+    {
+      "seed": 907,
+      "task": "add",
+      "n": 2,
+      "model": "TableCSP",
+      "exact": 0.0
+    },
+    {
+      "seed": 907,
+      "task": "add",
+      "n": 4,
+      "model": "Atlas2",
+      "exact": 0.0875
+    },
+    {
+      "seed": 907,
+      "task": "add",
+      "n": 4,
+      "model": "TableCSP",
+      "exact": 0.0125
+    },
+    {
+      "seed": 907,
+      "task": "add",
+      "n": 8,
+      "model": "Atlas2",
+      "exact": 0.8
+    },
+    {
+      "seed": 907,
+      "task": "add",
+      "n": 8,
+      "model": "TableCSP",
+      "exact": 0.3875
+    },
+    {
+      "seed": 907,
+      "task": "add",
+      "n": 16,
+      "model": "Atlas2",
+      "exact": 0.9
+    },
+    {
+      "seed": 907,
+      "task": "add",
+      "n": 16,
+      "model": "TableCSP",
+      "exact": 0.9
+    },
+    {
+      "seed": 907,
+      "task": "add",
+      "n": 32,
+      "model": "Atlas2",
+      "exact": 0.9
+    },
+    {
+      "seed": 907,
+      "task": "add",
+      "n": 32,
+      "model": "TableCSP",
+      "exact": 0.9
+    },
+    {
+      "seed": 907,
+      "task": "add",
+      "n": 96,
+      "model": "Atlas2",
+      "exact": 1.0
+    },
+    {
+      "seed": 907,
+      "task": "add",
+      "n": 96,
+      "model": "TableCSP",
+      "exact": 1.0
+    },
+    {
+      "seed": 907,
+      "task": "compose",
+      "n": 2,
+      "model": "Atlas2",
+      "exact": 0.0
+    },
+    {
+      "seed": 907,
+      "task": "compose",
+      "n": 2,
+      "model": "TableCSP",
+      "exact": 0.0
+    },
+    {
+      "seed": 907,
+      "task": "compose",
+      "n": 4,
+      "model": "Atlas2",
+      "exact": 0.025
+    },
+    {
+      "seed": 907,
+      "task": "compose",
+      "n": 4,
+      "model": "TableCSP",
+      "exact": 0.0
+    },
+    {
+      "seed": 907,
+      "task": "compose",
+      "n": 8,
+      "model": "Atlas2",
+      "exact": 0.2
+    },
+    {
+      "seed": 907,
+      "task": "compose",
+      "n": 8,
+      "model": "TableCSP",
+      "exact": 0.0
+    },
+    {
+      "seed": 907,
+      "task": "compose",
+      "n": 16,
+      "model": "Atlas2",
+      "exact": 0.575
+    },
+    {
+      "seed": 907,
+      "task": "compose",
+      "n": 16,
+      "model": "TableCSP",
+      "exact": 0.1125
+    },
+    {
+      "seed": 907,
+      "task": "compose",
+      "n": 32,
+      "model": "Atlas2",
+      "exact": 0.85
+    },
+    {
+      "seed": 907,
+      "task": "compose",
+      "n": 32,
+      "model": "TableCSP",
+      "exact": 0.35
+    },
+    {
+      "seed": 907,
+      "task": "compose",
+      "n": 96,
+      "model": "Atlas2",
+      "exact": 1.0
+    },
+    {
+      "seed": 907,
+      "task": "compose",
+      "n": 96,
+      "model": "TableCSP",
+      "exact": 1.0
+    },
+    {
+      "seed": 907,
+      "task": "text",
+      "n": 2,
+      "model": "Atlas2",
+      "exact": 0.0
+    },
+    {
+      "seed": 907,
+      "task": "text",
+      "n": 2,
+      "model": "TableCSP",
+      "exact": 0.0
+    },
+    {
+      "seed": 907,
+      "task": "text",
+      "n": 4,
+      "model": "Atlas2",
+      "exact": 0.575
+    },
+    {
+      "seed": 907,
+      "task": "text",
+      "n": 4,
+      "model": "TableCSP",
+      "exact": 0.575
+    },
+    {
+      "seed": 907,
+      "task": "text",
+      "n": 8,
+      "model": "Atlas2",
+      "exact": 1.0
+    },
+    {
+      "seed": 907,
+      "task": "text",
+      "n": 8,
+      "model": "TableCSP",
+      "exact": 1.0
+    },
+    {
+      "seed": 907,
+      "task": "text",
+      "n": 16,
+      "model": "Atlas2",
+      "exact": 1.0
+    },
+    {
+      "seed": 907,
+      "task": "text",
+      "n": 16,
+      "model": "TableCSP",
+      "exact": 1.0
+    },
+    {
+      "seed": 907,
+      "task": "text",
+      "n": 32,
+      "model": "Atlas2",
+      "exact": 1.0
+    },
+    {
+      "seed": 907,
+      "task": "text",
+      "n": 32,
+      "model": "TableCSP",
+      "exact": 1.0
+    },
+    {
+      "seed": 907,
+      "task": "text",
+      "n": 96,
+      "model": "Atlas2",
+      "exact": 1.0
+    },
+    {
+      "seed": 907,
+      "task": "text",
+      "n": 96,
+      "model": "TableCSP",
+      "exact": 1.0
+    },
+    {
+      "seed": 907,
+      "task": "reverse",
+      "n": 2,
+      "model": "Atlas2",
+      "exact": 0.0
+    },
+    {
+      "seed": 907,
+      "task": "reverse",
+      "n": 2,
+      "model": "TableCSP",
+      "exact": 0.0
+    },
+    {
+      "seed": 907,
+      "task": "reverse",
+      "n": 4,
+      "model": "Atlas2",
+      "exact": 0.0
+    },
+    {
+      "seed": 907,
+      "task": "reverse",
+      "n": 4,
+      "model": "TableCSP",
+      "exact": 0.0
+    },
+    {
+      "seed": 907,
+      "task": "reverse",
+      "n": 8,
+      "model": "Atlas2",
+      "exact": 0.0
+    },
+    {
+      "seed": 907,
+      "task": "reverse",
+      "n": 8,
+      "model": "TableCSP",
+      "exact": 0.0
+    },
+    {
+      "seed": 907,
+      "task": "reverse",
+      "n": 16,
+      "model": "Atlas2",
+      "exact": 0.0
+    },
+    {
+      "seed": 907,
+      "task": "reverse",
+      "n": 16,
+      "model": "TableCSP",
+      "exact": 0.0
+    },
+    {
+      "seed": 907,
+      "task": "reverse",
+      "n": 32,
+      "model": "Atlas2",
+      "exact": 0.0
+    },
+    {
+      "seed": 907,
+      "task": "reverse",
+      "n": 32,
+      "model": "TableCSP",
+      "exact": 0.0
+    },
+    {
+      "seed": 907,
+      "task": "reverse",
+      "n": 96,
+      "model": "Atlas2",
+      "exact": 0.0
+    },
+    {
+      "seed": 907,
+      "task": "reverse",
+      "n": 96,
+      "model": "TableCSP",
+      "exact": 0.0
+    },
+    {
+      "seed": 907,
+      "task": "parity",
+      "n": 2,
+      "model": "Atlas2",
+      "exact": 0.425
+    },
+    {
+      "seed": 907,
+      "task": "parity",
+      "n": 2,
+      "model": "TableCSP",
+      "exact": 0.0
+    },
+    {
+      "seed": 907,
+      "task": "parity",
+      "n": 4,
+      "model": "Atlas2",
+      "exact": 0.6375
+    },
+    {
+      "seed": 907,
+      "task": "parity",
+      "n": 4,
+      "model": "TableCSP",
+      "exact": 0.0125
+    },
+    {
+      "seed": 907,
+      "task": "parity",
+      "n": 8,
+      "model": "Atlas2",
+      "exact": 0.6375
+    },
+    {
+      "seed": 907,
+      "task": "parity",
+      "n": 8,
+      "model": "TableCSP",
+      "exact": 0.6375
+    },
+    {
+      "seed": 907,
+      "task": "parity",
+      "n": 16,
+      "model": "Atlas2",
+      "exact": 1.0
+    },
+    {
+      "seed": 907,
+      "task": "parity",
+      "n": 16,
+      "model": "TableCSP",
+      "exact": 1.0
+    },
+    {
+      "seed": 907,
+      "task": "parity",
+      "n": 32,
+      "model": "Atlas2",
+      "exact": 1.0
+    },
+    {
+      "seed": 907,
+      "task": "parity",
+      "n": 32,
+      "model": "TableCSP",
+      "exact": 1.0
+    },
+    {
+      "seed": 907,
+      "task": "parity",
+      "n": 96,
+      "model": "Atlas2",
+      "exact": 1.0
+    },
+    {
+      "seed": 907,
+      "task": "parity",
+      "n": 96,
+      "model": "TableCSP",
+      "exact": 1.0
+    },
+    {
+      "seed": 1013,
+      "task": "add",
+      "n": 2,
+      "model": "Atlas2",
+      "exact": 0.0
+    },
+    {
+      "seed": 1013,
+      "task": "add",
+      "n": 2,
+      "model": "TableCSP",
+      "exact": 0.0
+    },
+    {
+      "seed": 1013,
+      "task": "add",
+      "n": 4,
+      "model": "Atlas2",
+      "exact": 0.0
+    },
+    {
+      "seed": 1013,
+      "task": "add",
+      "n": 4,
+      "model": "TableCSP",
+      "exact": 0.0
+    },
+    {
+      "seed": 1013,
+      "task": "add",
+      "n": 8,
+      "model": "Atlas2",
+      "exact": 0.575
+    },
+    {
+      "seed": 1013,
+      "task": "add",
+      "n": 8,
+      "model": "TableCSP",
+      "exact": 0.075
+    },
+    {
+      "seed": 1013,
+      "task": "add",
+      "n": 16,
+      "model": "Atlas2",
+      "exact": 0.8875
+    },
+    {
+      "seed": 1013,
+      "task": "add",
+      "n": 16,
+      "model": "TableCSP",
+      "exact": 0.6125
+    },
+    {
+      "seed": 1013,
+      "task": "add",
+      "n": 32,
+      "model": "Atlas2",
+      "exact": 1.0
+    },
+    {
+      "seed": 1013,
+      "task": "add",
+      "n": 32,
+      "model": "TableCSP",
+      "exact": 1.0
+    },
+    {
+      "seed": 1013,
+      "task": "add",
+      "n": 96,
+      "model": "Atlas2",
+      "exact": 1.0
+    },
+    {
+      "seed": 1013,
+      "task": "add",
+      "n": 96,
+      "model": "TableCSP",
+      "exact": 1.0
+    },
+    {
+      "seed": 1013,
+      "task": "compose",
+      "n": 2,
+      "model": "Atlas2",
+      "exact": 0.0
+    },
+    {
+      "seed": 1013,
+      "task": "compose",
+      "n": 2,
+      "model": "TableCSP",
+      "exact": 0.0
+    },
+    {
+      "seed": 1013,
+      "task": "compose",
+      "n": 4,
+      "model": "Atlas2",
+      "exact": 0.0
+    },
+    {
+      "seed": 1013,
+      "task": "compose",
+      "n": 4,
+      "model": "TableCSP",
+      "exact": 0.0
+    },
+    {
+      "seed": 1013,
+      "task": "compose",
+      "n": 8,
+      "model": "Atlas2",
+      "exact": 0.1625
+    },
+    {
+      "seed": 1013,
+      "task": "compose",
+      "n": 8,
+      "model": "TableCSP",
+      "exact": 0.0
+    },
+    {
+      "seed": 1013,
+      "task": "compose",
+      "n": 16,
+      "model": "Atlas2",
+      "exact": 0.725
+    },
+    {
+      "seed": 1013,
+      "task": "compose",
+      "n": 16,
+      "model": "TableCSP",
+      "exact": 0.025
+    },
+    {
+      "seed": 1013,
+      "task": "compose",
+      "n": 32,
+      "model": "Atlas2",
+      "exact": 1.0
+    },
+    {
+      "seed": 1013,
+      "task": "compose",
+      "n": 32,
+      "model": "TableCSP",
+      "exact": 0.6375
+    },
+    {
+      "seed": 1013,
+      "task": "compose",
+      "n": 96,
+      "model": "Atlas2",
+      "exact": 1.0
+    },
+    {
+      "seed": 1013,
+      "task": "compose",
+      "n": 96,
+      "model": "TableCSP",
+      "exact": 1.0
+    },
+    {
+      "seed": 1013,
+      "task": "text",
+      "n": 2,
+      "model": "Atlas2",
+      "exact": 0.0
+    },
+    {
+      "seed": 1013,
+      "task": "text",
+      "n": 2,
+      "model": "TableCSP",
+      "exact": 0.0
+    },
+    {
+      "seed": 1013,
+      "task": "text",
+      "n": 4,
+      "model": "Atlas2",
+      "exact": 0.1
+    },
+    {
+      "seed": 1013,
+      "task": "text",
+      "n": 4,
+      "model": "TableCSP",
+      "exact": 0.1
+    },
+    {
+      "seed": 1013,
+      "task": "text",
+      "n": 8,
+      "model": "Atlas2",
+      "exact": 1.0
+    },
+    {
+      "seed": 1013,
+      "task": "text",
+      "n": 8,
+      "model": "TableCSP",
+      "exact": 1.0
+    },
+    {
+      "seed": 1013,
+      "task": "text",
+      "n": 16,
+      "model": "Atlas2",
+      "exact": 1.0
+    },
+    {
+      "seed": 1013,
+      "task": "text",
+      "n": 16,
+      "model": "TableCSP",
+      "exact": 1.0
+    },
+    {
+      "seed": 1013,
+      "task": "text",
+      "n": 32,
+      "model": "Atlas2",
+      "exact": 1.0
+    },
+    {
+      "seed": 1013,
+      "task": "text",
+      "n": 32,
+      "model": "TableCSP",
+      "exact": 1.0
+    },
+    {
+      "seed": 1013,
+      "task": "text",
+      "n": 96,
+      "model": "Atlas2",
+      "exact": 1.0
+    },
+    {
+      "seed": 1013,
+      "task": "text",
+      "n": 96,
+      "model": "TableCSP",
+      "exact": 1.0
+    },
+    {
+      "seed": 1013,
+      "task": "reverse",
+      "n": 2,
+      "model": "Atlas2",
+      "exact": 0.0
+    },
+    {
+      "seed": 1013,
+      "task": "reverse",
+      "n": 2,
+      "model": "TableCSP",
+      "exact": 0.0
+    },
+    {
+      "seed": 1013,
+      "task": "reverse",
+      "n": 4,
+      "model": "Atlas2",
+      "exact": 0.0
+    },
+    {
+      "seed": 1013,
+      "task": "reverse",
+      "n": 4,
+      "model": "TableCSP",
+      "exact": 0.0
+    },
+    {
+      "seed": 1013,
+      "task": "reverse",
+      "n": 8,
+      "model": "Atlas2",
+      "exact": 0.0
+    },
+    {
+      "seed": 1013,
+      "task": "reverse",
+      "n": 8,
+      "model": "TableCSP",
+      "exact": 0.0
+    },
+    {
+      "seed": 1013,
+      "task": "reverse",
+      "n": 16,
+      "model": "Atlas2",
+      "exact": 0.0
+    },
+    {
+      "seed": 1013,
+      "task": "reverse",
+      "n": 16,
+      "model": "TableCSP",
+      "exact": 0.0
+    },
+    {
+      "seed": 1013,
+      "task": "reverse",
+      "n": 32,
+      "model": "Atlas2",
+      "exact": 0.0
+    },
+    {
+      "seed": 1013,
+      "task": "reverse",
+      "n": 32,
+      "model": "TableCSP",
+      "exact": 0.0
+    },
+    {
+      "seed": 1013,
+      "task": "reverse",
+      "n": 96,
+      "model": "Atlas2",
+      "exact": 0.0
+    },
+    {
+      "seed": 1013,
+      "task": "reverse",
+      "n": 96,
+      "model": "TableCSP",
+      "exact": 0.0
+    },
+    {
+      "seed": 1013,
+      "task": "parity",
+      "n": 2,
+      "model": "Atlas2",
+      "exact": 0.175
+    },
+    {
+      "seed": 1013,
+      "task": "parity",
+      "n": 2,
+      "model": "TableCSP",
+      "exact": 0.025
+    },
+    {
+      "seed": 1013,
+      "task": "parity",
+      "n": 4,
+      "model": "Atlas2",
+      "exact": 0.45
+    },
+    {
+      "seed": 1013,
+      "task": "parity",
+      "n": 4,
+      "model": "TableCSP",
+      "exact": 0.05
+    },
+    {
+      "seed": 1013,
+      "task": "parity",
+      "n": 8,
+      "model": "Atlas2",
+      "exact": 0.725
+    },
+    {
+      "seed": 1013,
+      "task": "parity",
+      "n": 8,
+      "model": "TableCSP",
+      "exact": 0.725
+    },
+    {
+      "seed": 1013,
+      "task": "parity",
+      "n": 16,
+      "model": "Atlas2",
+      "exact": 1.0
+    },
+    {
+      "seed": 1013,
+      "task": "parity",
+      "n": 16,
+      "model": "TableCSP",
+      "exact": 1.0
+    },
+    {
+      "seed": 1013,
+      "task": "parity",
+      "n": 32,
+      "model": "Atlas2",
+      "exact": 1.0
+    },
+    {
+      "seed": 1013,
+      "task": "parity",
+      "n": 32,
+      "model": "TableCSP",
+      "exact": 1.0
+    },
+    {
+      "seed": 1013,
+      "task": "parity",
+      "n": 96,
+      "model": "Atlas2",
+      "exact": 1.0
+    },
+    {
+      "seed": 1013,
+      "task": "parity",
+      "n": 96,
+      "model": "TableCSP",
+      "exact": 1.0
+    }
+  ],
+  "noise": [
+    {
+      "seed": 811,
+      "rate": 0,
+      "corrupted": 0,
+      "exact": 1.0,
+      "mean_free": 0.0
+    },
+    {
+      "seed": 811,
+      "rate": 0.001,
+      "corrupted": 1,
+      "exact": 0.0,
+      "mean_free": 11.375
+    },
+    {
+      "seed": 811,
+      "rate": 0.01,
+      "corrupted": 15,
+      "exact": 0.0,
+      "mean_free": 23.5375
+    },
+    {
+      "seed": 811,
+      "rate": 0.05,
+      "corrupted": 60,
+      "exact": 0.0,
+      "mean_free": 24.0
+    },
+    {
+      "seed": 907,
+      "rate": 0,
+      "corrupted": 0,
+      "exact": 1.0,
+      "mean_free": 0.0
+    },
+    {
+      "seed": 907,
+      "rate": 0.001,
+      "corrupted": 2,
+      "exact": 0.0,
+      "mean_free": 17.0875
+    },
+    {
+      "seed": 907,
+      "rate": 0.01,
+      "corrupted": 17,
+      "exact": 0.0,
+      "mean_free": 23.2125
+    },
+    {
+      "seed": 907,
+      "rate": 0.05,
+      "corrupted": 70,
+      "exact": 0.0,
+      "mean_free": 23.7875
+    },
+    {
+      "seed": 1013,
+      "rate": 0,
+      "corrupted": 0,
+      "exact": 1.0,
+      "mean_free": 0.0
+    },
+    {
+      "seed": 1013,
+      "rate": 0.001,
+      "corrupted": 1,
+      "exact": 0.0,
+      "mean_free": 11.3
+    },
+    {
+      "seed": 1013,
+      "rate": 0.01,
+      "corrupted": 12,
+      "exact": 0.0,
+      "mean_free": 23.0
+    },
+    {
+      "seed": 1013,
+      "rate": 0.05,
+      "corrupted": 62,
+      "exact": 0.0,
+      "mean_free": 23.7625
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "consensus": {
+    "partial_flops": 384468096,
+    "ops": {
+      "aten::mul": 3726208,
+      "aten::add": 2664704,
+      "aten::addmm": 100663296,
+      "aten::mm": 277413888
+    },
+    "cpu_s_per_step": 0.022379291150000015
+  },
+  "transformer": {
+    "partial_flops": 378343648,
+    "ops": {
+      "aten::mul": 4192,
+      "aten::add": 262272,
+      "aten::addmm": 100663296,
+      "aten::mm": 277413888
+    },
+    "cpu_s_per_step": 0.014934084849999984
+  },
+  "ssm": {
+    "partial_flops": 379969024,
+    "ops": {
+      "aten::addmm": 100663296,
+      "aten::mul": 1185664,
+      "aten::add": 706176,
+      "aten::mm": 277413888
+    },
+    "cpu_s_per_step": 0.016774640375000004
+  },
+  "gru": {
+    "partial_flops": 378315264,
+    "ops": {
+      "aten::mm": 314572800,
+      "aten::addmm": 62914560,
+      "aten::add": 434688,
+      "aten::mul": 393216
+    },
+    "cpu_s_per_step": 0.02161824415
+  }
+}

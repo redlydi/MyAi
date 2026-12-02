@@ -1,0 +1,27 @@
+[
+  {
+    "length": 12,
+    "monolithic_ms": 0.09727700000894401,
+    "balanced_ms": 0.11231999997107778
+  },
+  {
+    "length": 48,
+    "monolithic_ms": 0.37324300001273514,
+    "balanced_ms": 0.3472139999303181
+  },
+  {
+    "length": 192,
+    "monolithic_ms": 1.4498570000114341,
+    "balanced_ms": 1.3678130000016608
+  },
+  {
+    "length": 768,
+    "monolithic_ms": 5.04701100010152,
+    "balanced_ms": 3.867042000024412
+  },
+  {
+    "length": 3072,
+    "monolithic_ms": 20.265412000071592,
+    "balanced_ms": 15.57206400002542
+  }
+]
